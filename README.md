@@ -23,30 +23,21 @@ languages: ["Spanish (Native)", "English (B2)"]
 focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
 ```
 
-<div align="center">
-
-![ERP users](https://img.shields.io/badge/ERP%20users-100%2B-A78BFA?style=for-the-badge&labelColor=1F2937)
-![AI tools](https://img.shields.io/badge/AI%20business%20tools-99-22D3EE?style=for-the-badge&labelColor=1F2937)
-![Tests](https://img.shields.io/badge/automated%20tests-1%2C300%2B-34D399?style=for-the-badge&labelColor=1F2937)
-![Commits](https://img.shields.io/badge/commits%20(private)-1%2C200%2B-F472B6?style=for-the-badge&labelColor=1F2937)
-
-</div>
-
 ---
 
-### >_ What I work on
+### >_ What I currently work on
 
-Junior full stack developer on a Peruvian ERP with **100+ active users**, in a team of 4. The code is private, so here is a summary:
+Junior full stack developer on a Peruvian ERP with **100+ active users**, in a team of 5 developers. The code is private, so here is a summary:
 
-- 🤖 **AI assistant for the ERP**, from prototype to production: **99 business tools** over read-only SQL, per-profile access (sales, accounting, admin), voice input, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts.
-- 🔌 **Agent bridge in Node.js**: SSE streaming, JWT, tools over **MCP**, a concurrency queue and memory across conversations. UI in **Angular + TypeScript**.
-- ✅ **1,300+ automated tests** (143 files) and a **GitHub Actions** workflow on every push.
-- 🧾 **Electronic invoicing and dispatch guides (GRE) for SUNAT**: accepted invoices and guides, transfer reasons and rejection handling.
-- ⚙️ **Windows services in .NET 9** for the SUNAT SOL and SUNAFIL inboxes: polling, retries and alerts when sync stops. Hangfire jobs for the SUNAT electronic inbox.
-- ⚡ **Performance**: removed N+1 queries in critical processes.
+- **AI assistant for the ERP**, from prototype to production: **99 business tools** over read-only SQL, per-profile access (sales, accounting, admin), voice input, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts.
+- **Agent bridge in Node.js**: SSE streaming, JWT, tools over **MCP**, a concurrency queue and memory across conversations. UI in **Angular + TypeScript**.
+- **1,300+ automated tests** (143 files) and a **GitHub Actions** workflow on every push.
+- **Electronic invoicing and dispatch guides (GRE) for SUNAT**: accepted invoices and guides, transfer reasons and rejection handling.
+- **Windows services in .NET 9** for the SUNAT SOL and SUNAFIL inboxes: polling, retries and alerts when sync stops. Hangfire jobs for the SUNAT electronic inbox.
+- **Performance**: removed N+1 queries in critical processes.
 
 > [!NOTE]
-> My 1,200+ commits live in private company repositories (Angular frontend, .NET 9 / Node.js backend), so they do not show in the contribution graph.
+> 1,389 commits on the main branch of the private ERP repositories (598 Angular frontend, 791 .NET 9 / Node.js backend) as of December 2026. They do not show in the contribution graph.
 
 ---
 
@@ -56,7 +47,7 @@ Junior full stack developer on a Peruvian ERP with **100+ active users**, in a t
 <tr>
 <td width="50%" valign="top">
 
-#### 🚚 [gre-xml-pe](https://github.com/rmm-01/gre-xml-pe)
+#### [gre-xml-pe](https://github.com/rmm-01/gre-xml-pe)
 Builds SUNAT Electronic Dispatch Guide XML (UBL 2.1) with XSD validation, digital signature and a simulated SUNAT that answers like the real one.
 
 ![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -66,19 +57,18 @@ Builds SUNAT Electronic Dispatch Guide XML (UBL 2.1) with XSD validation, digita
 </td>
 <td width="50%" valign="top">
 
-#### 🛡️ [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
+#### [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
 Extended fork of [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter): per-user quotas for a shared Claude Code subscription, uninstall verifier, real token tracking and Windows fixes.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![140+ commits](https://img.shields.io/badge/140%2B%20commits-374151?style=flat-square)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔎 [consulta-ruc-pe](https://github.com/rmm-01/consulta-ruc-pe)
+#### [consulta-ruc-pe](https://github.com/rmm-01/consulta-ruc-pe)
 RUC/DNI lookup API with local check-digit validation, caching, and clear errors when the upstream service fails.
 
 ![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -87,7 +77,7 @@ RUC/DNI lookup API with local check-digit validation, caching, and clear errors 
 </td>
 <td width="50%" valign="top">
 
-#### 💱 [tipo-cambio-pe](https://github.com/rmm-01/tipo-cambio-pe)
+#### [tipo-cambio-pe](https://github.com/rmm-01/tipo-cambio-pe)
 Official PEN/USD exchange rate API from SUNAT with automatic BCRP fallback and a daily history in SQLite.
 
 ![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -98,12 +88,11 @@ Official PEN/USD exchange rate API from SUNAT with automatic BCRP fallback and a
 <tr>
 <td colspan="2" valign="top">
 
-#### 📱 EducaKotlin <sub>(private)</sub>
-Native Android app for a school system: attendance, schedules, grades, messaging, forum and video calls. In closed testing.
+#### Android App <sub>(private)</sub>
+Native Android client for a multi-role management platform: attendance, schedules, messaging, forum and video calls. In closed testing on Google Play.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![230+ commits](https://img.shields.io/badge/230%2B%20commits-374151?style=flat-square)
 
 </td>
 </tr>
