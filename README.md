@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:A78BFA,100:22D3EE&height=200&section=header&text=Ricardo%20Mendoza&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Systems%20Engineering&descSize=16&descAlignY=55&descColor=E2E8F0&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:A78BFA,100:22D3EE&height=200&section=header&text=Ricardo%20Mendoza&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Junior%20Full%20Stack%20Developer%20%7C%20Systems%20Engineering&descSize=16&descAlignY=55&descColor=E2E8F0&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Full+Stack+Developer;.NET+9+%7C+Angular+%7C+Node.js;Building+LLM+agents+with+tool-calling;ERP+%2B+SUNAT+electronic+invoicing" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Junior+Full+Stack+Developer;.NET+9+%7C+Angular+%7C+Node.js;Building+LLM+agents+with+tool-calling;ERP+%2B+SUNAT+electronic+invoicing" alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ricardo-mendoza-marcacuzco)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricardor.mendozam@gmail.com)
@@ -17,7 +17,7 @@
 ```yaml
 name: Ricardo Mendoza
 location: "Lima, Perú"
-current_role: "Full Stack Developer @ ARMATTURA S.A.C. (since Apr 2026)"
+current_role: "Junior Full Stack Developer @ ARMATTURA S.A.C. (since Apr 2026)"
 education: "Bachiller en Ingeniería de Sistemas Computacionales - UPN"
 languages: ["Spanish (Native)", "English (B2)"]
 focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
@@ -36,7 +36,7 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ### >_ What I work on
 
-Full stack developer on a Peruvian ERP with **100+ active users**, in a team of 4. The code is private, so here is a summary:
+Junior full stack developer on a Peruvian ERP with **100+ active users**, in a team of 4. The code is private, so here is a summary:
 
 - 🤖 **AI assistant for the ERP**, from prototype to production: **99 business tools** over read-only SQL, per-profile access (sales, accounting, admin), voice input, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts.
 - 🔌 **Agent bridge in Node.js**: SSE streaming, JWT, tools over **MCP**, a concurrency queue and memory across conversations. UI in **Angular + TypeScript**.
