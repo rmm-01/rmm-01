@@ -113,31 +113,32 @@ Junior full stack developer on a **Peruvian mining ERP** with **100+ active user
 
 ### Private project · Educational Android app
 
-- **Kotlin Multiplatform + Compose Multiplatform**: multi-role Android client with attendance, schedules, grades, messaging/forum, offline content (Room), Ktor, Koin and SignalR; private base of the public [AulaNova](https://github.com/rmm-01/aulanova) version.
+- **Kotlin Multiplatform + Compose Multiplatform**: multi-role Android client with attendance, schedules, grades, messaging/forum, offline content (Room), Ktor, Koin and SignalR; private base of the public [AulaFelis](https://github.com/rmm-01/aulafelis) version.
 
 ---
 
 ### Portfolio
 
-Public, working projects with fictional data. **AulaNova, Vulpex ERP, Vulpex Asistente and Vulpex Asistente ERP are public versions of private projects.** Each card links to its repository with a demo and documentation.
+Public, working projects with fictional data. **AulaFelis, Vulpex ERP, Vulpex Asistente and Vulpex Asistente ERP are public versions of private projects.** Each card links to its repository with a demo and documentation.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 <p align="center">
-  <a href="https://github.com/rmm-01/aulanova">
-    <img src="https://raw.githubusercontent.com/rmm-01/aulanova/main/docs/demo.gif" alt="AulaNova demo" width="122"/>
+  <a href="https://github.com/rmm-01/aulafelis">
+    <img src="https://raw.githubusercontent.com/rmm-01/aulafelis/main/docs/demo.gif" alt="AulaFelis demo" width="122"/>
   </a>
 </p>
 
-#### [AulaNova](https://github.com/rmm-01/aulanova)
+#### [AulaFelis](https://github.com/rmm-01/aulafelis)
 Android academic management app built with **Kotlin Multiplatform + Compose Multiplatform**: role-based home, attendance, grades, schedule, course content, messaging/forum and a local demo mode without a backend.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Compose](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
 ![Room](https://img.shields.io/badge/Room%20KMP-3DDC84?style=flat-square&logo=android&logoColor=white)
+[![Download APK](https://img.shields.io/badge/Download%20APK-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rmm-01/aulafelis/releases/latest)
 
 </td>
 <td width="50%" valign="top">

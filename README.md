@@ -113,31 +113,32 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
 
 ### Proyecto privado · App Android educativa
 
-- **Kotlin Multiplatform + Compose Multiplatform**: cliente Android multirol con asistencia, horarios, calificaciones, mensajería/foro, contenido offline (Room), Ktor, Koin y SignalR; base privada de la versión pública [AulaNova](https://github.com/rmm-01/aulanova).
+- **Kotlin Multiplatform + Compose Multiplatform**: cliente Android multirol con asistencia, horarios, calificaciones, mensajería/foro, contenido offline (Room), Ktor, Koin y SignalR; base privada de la versión pública [AulaFelis](https://github.com/rmm-01/aulafelis).
 
 ---
 
 ### Portafolio
 
-Proyectos públicos, funcionales y con datos ficticios. **AulaNova, Vulpex ERP, Vulpex Asistente y Vulpex Asistente ERP son versiones públicas de proyectos privados.** Cada tarjeta enlaza al repositorio con su demo y documentación.
+Proyectos públicos, funcionales y con datos ficticios. **AulaFelis, Vulpex ERP, Vulpex Asistente y Vulpex Asistente ERP son versiones públicas de proyectos privados.** Cada tarjeta enlaza al repositorio con su demo y documentación.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 <p align="center">
-  <a href="https://github.com/rmm-01/aulanova">
-    <img src="https://raw.githubusercontent.com/rmm-01/aulanova/main/docs/demo.gif" alt="Demo de AulaNova" width="122"/>
+  <a href="https://github.com/rmm-01/aulafelis">
+    <img src="https://raw.githubusercontent.com/rmm-01/aulafelis/main/docs/demo.gif" alt="Demo de AulaFelis" width="122"/>
   </a>
 </p>
 
-#### [AulaNova](https://github.com/rmm-01/aulanova)
+#### [AulaFelis](https://github.com/rmm-01/aulafelis)
 App Android de gestión académica con **Kotlin Multiplatform + Compose Multiplatform**: inicio por rol, asistencia, calificaciones, horario, contenido, mensajería/foro y modo demo local sin backend.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Compose](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
 ![Room](https://img.shields.io/badge/Room%20KMP-3DDC84?style=flat-square&logo=android&logoColor=white)
+[![Descargar APK](https://img.shields.io/badge/Descargar%20APK-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rmm-01/aulafelis/releases/latest)
 
 </td>
 <td width="50%" valign="top">
