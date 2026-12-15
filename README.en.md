@@ -31,16 +31,15 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ---
 
-### AI with judgment, not vibe coding
+### AI with judgment
 
-I use AI as a technical copilot, not as a substitute for judgment. I work with **Claude (Claude Code)** and models such as **DeepSeek through OpenCode**, choosing the tool for the task and evaluating every suggestion before integrating it: I read the code, review the diff, run tests and check security, performance and maintainability. AI speeds up exploration and drafting; architecture decisions, validation and final responsibility stay with me.
+I use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots: I choose the model for the task and validate every suggestion with code review, tests and security judgment before integrating it.
 
-| What I do | What I don't do |
+| What to aim for | What to avoid |
 |---|---|
-| Use Claude and DeepSeek via OpenCode as copilots | Accept code without reading or understanding it |
-| Pick the model based on the task and context | Delegate architecture decisions to a model |
-| Review diffs, run tests and validate security | Paste an answer without testing it |
-| Use AI to explore, document and speed up delivery | Ship without human review |
+| Pick the model based on the task | Accepting code without reading it |
+| Review the diff and run tests | Delegating architecture decisions |
+| Keep security and performance judgment | Shipping without human review |
 
 ---
 

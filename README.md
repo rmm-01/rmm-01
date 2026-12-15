@@ -31,16 +31,15 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ---
 
-### IA con criterio, no vibecoding
+### IA con criterio
 
-Uso IA como copiloto técnico, no como sustituto del criterio. Trabajo con **Claude (Claude Code)** y modelos como **DeepSeek a través de OpenCode**, eligiendo la herramienta según la tarea y evaluando cada propuesta antes de integrarla: leo el código, reviso el diff, ejecuto pruebas y verifico seguridad, rendimiento y mantenibilidad. La IA acelera la exploración y el borrador; las decisiones de arquitectura, la validación y la responsabilidad final son mías.
+Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos: elijo el modelo según la tarea y valido cada propuesta con revisión de código, pruebas y criterio de seguridad antes de integrarla.
 
-| Lo que sí hago | Lo que no hago |
+| Lo que se busca | Lo que se evita |
 |---|---|
-| Uso Claude y DeepSeek vía OpenCode como copilotos | Aceptar código sin leerlo ni entenderlo |
-| Elijo el modelo según la tarea y el contexto | Delegar decisiones de arquitectura a un modelo |
-| Reviso diffs, corro tests y valido seguridad | Pegar una respuesta sin probarla |
-| Uso IA para explorar, documentar y acelerar la entrega | Publicar sin revisión humana |
+| Elegir el modelo según la tarea | Aceptar código sin leerlo |
+| Revisar el diff y ejecutar pruebas | Delegar decisiones de arquitectura |
+| Mantener criterio de seguridad y rendimiento | Publicar sin revisión humana |
 
 ---
 
