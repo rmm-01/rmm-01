@@ -149,7 +149,7 @@ Android academic management app built with **Kotlin Multiplatform + Compose Mult
 </p>
 
 #### [Vulpex ERP](https://github.com/rmm-01/vulpex-erp)
-Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, inventory, invoicing with simulated SUNAT, manufacturing, quality, fleet, HR, finance, auditing and executive dashboard.
+Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, inventory, invoicing with simulated SUNAT, manufacturing, quality, fleet, HR, finance, auditing and executive dashboard; 6 months of demo data and CSV/Excel/PDF export.
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -168,11 +168,12 @@ Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, 
 </p>
 
 #### [Vulpex Asistente](https://github.com/rmm-01/vulpex-asistente)
-**Windows + Electron** desktop assistant: chat with SSE streaming, dynamic tables, proposals with approval, floating orb, native notifications and a local demo engine.
+**Windows + Electron** desktop assistant: chat with SSE streaming, dynamic tables, proposals with approval, **orb mode**, native notifications, voice dictation and read-aloud, and a local demo engine.
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+[![Download demo](https://img.shields.io/badge/Download%20demo-Windows-2ea44f?style=flat-square&logo=windows&logoColor=white)](https://github.com/rmm-01/vulpex-asistente/releases/latest)
 
 </td>
 <td width="50%" valign="top">
@@ -184,7 +185,7 @@ Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, 
 </p>
 
 #### [Vulpex Asistente ERP](https://github.com/rmm-01/vulpex-asistente-erp)
-**ERP** assistant with a **.NET 10** backend and **Angular 22** frontend: tool-calling, 7 tools, read-only SQL, SSE streaming and a proposal inbox with approval.
+**ERP** assistant with a **.NET 10** backend and **Angular 22** frontend: tool-calling, **11 tools**, demo roles, voice, read-only SQL, SSE streaming and a proposal inbox with approval.
 
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)

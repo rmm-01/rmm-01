@@ -149,7 +149,7 @@ App Android de gestión académica con **Kotlin Multiplatform + Compose Multipla
 </p>
 
 #### [Vulpex ERP](https://github.com/rmm-01/vulpex-erp)
-ERP full-stack **Angular 22 + .NET 10 + SQLite**: ventas, compras, inventario, facturación con SUNAT simulada, manufactura, calidad, flota, RRHH, finanzas, auditoría y dashboard ejecutivo.
+ERP full-stack **Angular 22 + .NET 10 + SQLite**: ventas, compras, inventario, facturación con SUNAT simulada, manufactura, calidad, flota, RRHH, finanzas, auditoría y dashboard ejecutivo; datos demo de 6 meses y exportación CSV/Excel/PDF.
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -168,11 +168,12 @@ ERP full-stack **Angular 22 + .NET 10 + SQLite**: ventas, compras, inventario, f
 </p>
 
 #### [Vulpex Asistente](https://github.com/rmm-01/vulpex-asistente)
-Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas dinámicas, propuestas con aprobación, orbe flotante, notificaciones nativas y motor de demostración local.
+Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas dinámicas, propuestas con aprobación, **modo orbe**, notificaciones nativas, dictado y lectura en voz alta, y motor de demostración local.
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+[![Descargar demo](https://img.shields.io/badge/Descargar%20demo-Windows-2ea44f?style=flat-square&logo=windows&logoColor=white)](https://github.com/rmm-01/vulpex-asistente/releases/latest)
 
 </td>
 <td width="50%" valign="top">
@@ -184,7 +185,7 @@ Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas d
 </p>
 
 #### [Vulpex Asistente ERP](https://github.com/rmm-01/vulpex-asistente-erp)
-Asistente **ERP** con backend **.NET 10** y frontend **Angular 22**: tool-calling, 7 herramientas, SQL de solo lectura, streaming SSE y bandeja de propuestas con aprobación.
+Asistente **ERP** con backend **.NET 10** y frontend **Angular 22**: tool-calling, **11 herramientas**, roles de demostración, voz, SQL de solo lectura, streaming SSE y bandeja de propuestas con aprobación.
 
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
