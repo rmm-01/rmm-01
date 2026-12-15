@@ -100,7 +100,7 @@ Junior full stack developer on a **Peruvian mining ERP** with **100+ active user
   </tbody>
 </table>
 
-**Ecosystem:** Angular 21 + PrimeNG frontend, Electron desktop app, .NET 9 + EF Core/SQL Server API, .NET MAUI 10 mobile app, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
+**Ecosystem:** Angular 21 + PrimeNG frontend, Electron desktop app, .NET 9 + EF Core/SQL Server API, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
 
 - **AI assistant for the ERP**, from prototype to production: **190 business tools** over read-only SQL, per-profile access (admin, commercial, accounting), PDF reading, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts. Includes an evaluation harness with real regression questions run under each user's profile.
 - **Agent bridge in Node.js (SSE + MCP)**: I maintain and extend the bridge that validates JWT against the API, runs Claude Code with MCP tools and 10-minute agent tokens, with a concurrency queue (5 simultaneous answers), memory across conversations and an admin/model console.
@@ -108,7 +108,7 @@ Junior full stack developer on a **Peruvian mining ERP** with **100+ active user
 - **.NET 9 backend (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: I work on commercial, logistics, warehouse, plant, production, geology, laboratory, transport, attendance and invoicing modules, with PDF/Excel, Azure Blob and role-based JWT; N+1 query optimization in critical processes.
 - **Electronic invoicing and GRE for SUNAT**: invoices, credit/debit notes, dispatch guides, withholdings/certificates, payment declarations and reports; independent .NET 9 Windows services for SUNAT SOL and SUNAFIL inboxes (retries and health monitoring), with Hangfire jobs in the API for notifications and scheduled syncs.
 - **Collaboration on Python laboratory automation**: contributed occasionally to the email watcher that processes external lab reports (SGS, AHK, Bureau Veritas) and leaves uncertain cases for human review.
-- **Angular 21 + PrimeNG frontend**: development and evolution of the web assistant (chat, voice/dictation, tables, proposals and admin panel), real-time integration with SignalR (chat and assistant streaming) and improvements in commercial, attendance and invoicing modules; the team's stack includes a companion .NET MAUI 10 mobile app.
+- **Angular 21 + PrimeNG frontend**: development and evolution of the web assistant (chat, voice/dictation, tables, proposals and admin panel), real-time integration with SignalR (chat and assistant streaming) and improvements in commercial, attendance and invoicing modules.
 - **Quality**: automated backend (xUnit) and frontend (Karma/Jasmine) tests, an AI assistant regression exam with real questions and each user's profile/role, and tests for hidden instruction injection in data.
 
 ### Private project · Educational Android app
