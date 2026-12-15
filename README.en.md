@@ -29,10 +29,6 @@ languages: ["Spanish (Native)", "English (B2)"]
 focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
 ```
 
----
-
-### AI with judgment
-
 I mainly use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots, and occasionally experiment with other models (GLM, Muse, Big Pickle, etc.). I choose the model for the task and validate every suggestion with code review, tests and security judgment before integrating it.
 
 <table align="center">

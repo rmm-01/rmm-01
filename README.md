@@ -29,10 +29,6 @@ languages: ["Spanish (Native)", "English (B2)"]
 focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
 ```
 
----
-
-### IA con criterio
-
 Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos principales; de vez en cuando experimento con otros modelos (GLM, Muse, Big Pickle, etc.). Elijo el modelo según la tarea y valido cada propuesta con revisión de código, pruebas y criterio de seguridad antes de integrarla.
 
 <table align="center">
