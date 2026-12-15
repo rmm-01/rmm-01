@@ -43,15 +43,23 @@ I use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots: I choo
 
 ---
 
-### Impact on the private ERP
+### Private contributions
 
-Junior full stack developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers. The company code is private; this is a summary of what I build:
+I work on private company repositories; these are the real numbers of my contribution on `main`, accumulated across my experience. They do not show in the contribution graph.
 
-| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | 99 | 1,300+ | 100+ |
-|:---:|:---:|:---:|:---:|
-| **private commits** on `main`<br/><sub><!-- STATS_SPLIT -->607 frontend · 844 backend<!-- /STATS_SPLIT --></sub> | **AI business tools** | **automated tests** | **active ERP users** |
+| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | <!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --> | <!-- STATS_REPOS -->2<!-- /STATS_REPOS --> |
+|:---:|:---:|:---:|
+| **private commits** on `main`<br/><sub>accumulated across private repos</sub> | **companies / projects**<br/><sub>tracked</sub> | **private repositories**<br/><sub>tracked</sub> |
 
-> Actual count as of **<!-- STATS_DATE -->December 15, 2026<!-- /STATS_DATE -->** on the `main` branch of the private ERP repositories (<!-- STATS_DETAIL -->607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->). They do not show in the contribution graph.
+> Counted as of **<!-- STATS_DATE -->December 15, 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->Mining ERP: 607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->. New repositories or companies are added to this total automatically.
+
+### Current experience · Mining ERP
+
+Junior full stack developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers.
+
+| 99 | 1,300+ | 100+ |
+|:---:|:---:|:---:|
+| **AI business tools** | **automated tests** | **active ERP users** |
 
 **Ecosystem:** Angular 21 + PrimeNG + Capacitor (Android) frontend, .NET 9 + EF Core/SQL Server API, .NET MAUI 10 mobile app, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
 

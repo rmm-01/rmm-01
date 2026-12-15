@@ -1,17 +1,21 @@
 #!/usr/bin/env node
 
 /**
- * Actualiza los contadores de commits privados del README del perfil.
+ * Actualiza las métricas generales de contribución privada del README del perfil.
  *
  * Variables de entorno:
  *   STATS_TOKEN          PAT con lectura de los repositorios privados.
- *   PRIVATE_STATS_REPOS  Una línea por repo: owner/repo|clave|categoría
- *                        Ej.: area-sistemas-deochryso/Gestor|frontend|Angular frontend
+ *   PRIVATE_STATS_REPOS  Una línea por repo:
+ *                        empresa_es|empresa_en|owner/repo|etiqueta_es|etiqueta_en
+ *                        Ej.: ERP minero|Mining ERP|area-sistemas-deochryso/Gestor|Angular frontend|Angular frontend
  *
- * Solo modifica el README cuando cambian los conteos, para no crear un commit diario
- * cuando no hay actividad. La fecha se actualiza junto con el último cambio real.
- * Si el token pierde acceso a los repositorios privados, conserva las últimas cifras
- * y termina sin error para no generar avisos rojos tras una salida de la organización.
+ * Suma todos los repositorios privados configurados y actualiza:
+ *   total de commits, cantidad de empresas/proyectos, cantidad de repositorios,
+ *   desglose por empresa y fecha del último conteo.
+ *
+ * Solo modifica el README cuando cambia algún valor, para no crear un commit diario
+ * sin actividad. Si el token pierde acceso a los repositorios privados, conserva las
+ * últimas cifras y termina sin error para no generar avisos rojos tras una salida.
  */
 
 import fs from 'node:fs';
@@ -26,7 +30,7 @@ if (!token) {
   process.exit(1);
 }
 if (!reposRaw) {
-  console.error('Falta PRIVATE_STATS_REPOS (secreto con la lista owner/repo|clave|categoría)');
+  console.error('Falta PRIVATE_STATS_REPOS (secreto con la lista de repositorios)');
   process.exit(1);
 }
 
@@ -35,12 +39,12 @@ const repos = reposRaw
   .map((line) => line.trim())
   .filter((line) => line && !line.startsWith('#'))
   .map((line) => {
-    const [fullName, key, label] = line.split('|').map((s) => s && s.trim());
+    const [companyEs, companyEn, fullName, labelEs, labelEn] = line.split('|').map((s) => s && s.trim());
     const [owner, repo] = (fullName || '').split('/');
-    if (!owner || !repo || !key || !label) {
+    if (!companyEs || !companyEn || !owner || !repo || !labelEs || !labelEn) {
       throw new Error(`Línea inválida en PRIVATE_STATS_REPOS: "${line}"`);
     }
-    return { owner, repo, key, label };
+    return { companyEs, companyEn, owner, repo, labelEs, labelEn };
   });
 
 if (!repos.length) {
@@ -91,8 +95,8 @@ async function main() {
   const viewerId = viewer.viewer.id;
   const viewerLogin = viewer.viewer.login;
 
-  const counts = {};
-  for (const { owner, repo, key, label } of repos) {
+  const results = [];
+  for (const entry of repos) {
     const data = await graphql(
       `query($owner: String!, $name: String!, $author: ID!) {
         repository(owner: $owner, name: $name) {
@@ -106,32 +110,38 @@ async function main() {
           }
         }
       }`,
-      { owner, name: repo, author: viewerId },
+      { owner: entry.owner, name: entry.repo, author: viewerId },
     );
     const repoData = data.repository;
     if (!repoData?.defaultBranchRef?.target) {
-      throw new AccessLostError(`${owner}/${repo} sin rama accesible`);
+      throw new AccessLostError(`${entry.owner}/${entry.repo} sin rama accesible`);
     }
-    counts[key] = {
-      count: repoData.defaultBranchRef.target.history.totalCount,
-      label,
-      branch: repoData.defaultBranchRef.name,
-    };
-    console.log(`${owner}/${repo} (${viewerLogin} en ${repoData.defaultBranchRef.name}): ${counts[key].count}`);
+    const count = repoData.defaultBranchRef.target.history.totalCount;
+    results.push({ ...entry, count, branch: repoData.defaultBranchRef.name });
+    console.log(`${entry.owner}/${entry.repo} (${viewerLogin} en ${repoData.defaultBranchRef.name}): ${count}`);
   }
 
   const fmt = (n) => n.toLocaleString('en-US');
-  const keys = Object.keys(counts);
-  const total = keys.reduce((sum, k) => sum + counts[k].count, 0);
-  const [primaryKey, secondaryKey] = keys;
-  if (!primaryKey || !secondaryKey) {
-    throw new Error('Se esperaban al menos dos repositorios (frontend y backend)');
-  }
+  const total = results.reduce((sum, r) => sum + r.count, 0);
+  const companies = new Set(results.map((r) => r.companyEs));
+  const repoCount = results.length;
 
-  const frontend = counts[primaryKey];
-  const backend = counts[secondaryKey];
-  const split = `${fmt(frontend.count)} frontend · ${fmt(backend.count)} backend`;
-  const detail = `${fmt(frontend.count)} ${frontend.label} + ${fmt(backend.count)} ${backend.label}`;
+  const groupByCompany = (field) => {
+    const groups = [];
+    for (const r of results) {
+      let group = groups.find((g) => g.name === r[field]);
+      if (!group) {
+        group = { name: r[field], items: [] };
+        groups.push(group);
+      }
+      group.items.push(r);
+    }
+    return groups;
+  };
+  const detailFor = (companyField, labelField) =>
+    groupByCompany(companyField)
+      .map((g) => `${g.name}: ${g.items.map((r) => `${fmt(r.count)} ${r[labelField]}`).join(' + ')}`)
+      .join(' · ');
 
   const limaDate = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'America/Lima',
@@ -151,9 +161,20 @@ async function main() {
     'January', 'February', 'March', 'April', 'May', 'June',
     'July', 'August', 'September', 'October', 'November', 'December',
   ];
-  const dates = {
-    'README.md': `${day} de ${meses[month - 1]} de ${year}`,
-    'README.en.md': `${mesesEn[month - 1]} ${day}, ${year}`,
+
+  const valuesEs = {
+    STATS_TOTAL: fmt(total),
+    STATS_COMPANIES: fmt(companies.size),
+    STATS_REPOS: fmt(repoCount),
+    STATS_DATE: `${day} de ${meses[month - 1]} de ${year}`,
+    STATS_DETAIL: detailFor('companyEs', 'labelEs'),
+  };
+  const valuesEn = {
+    STATS_TOTAL: fmt(total),
+    STATS_COMPANIES: fmt(companies.size),
+    STATS_REPOS: fmt(repoCount),
+    STATS_DATE: `${mesesEn[month - 1]} ${day}, ${year}`,
+    STATS_DETAIL: detailFor('companyEn', 'labelEn'),
   };
 
   const readMarker = (content, name) => {
@@ -167,24 +188,26 @@ async function main() {
     return content.replace(re, `$1${value}$2`);
   };
 
-  const files = ['README.md', 'README.en.md'];
-  const current = Object.fromEntries(files.map((f) => [f, fs.readFileSync(f, 'utf8')]));
-  const currentTotal = readMarker(current['README.md'], 'STATS_TOTAL');
-  const currentSplit = readMarker(current['README.md'], 'STATS_SPLIT');
+  const files = [
+    { path: 'README.md', values: valuesEs },
+    { path: 'README.en.md', values: valuesEn },
+  ];
+  const current = Object.fromEntries(files.map((f) => [f.path, fs.readFileSync(f.path, 'utf8')]));
 
-  if (currentTotal === fmt(total) && currentSplit === split) {
-    console.log(`Sin cambios (${fmt(total)} commits: ${split})`);
+  const dynamicKeys = ['STATS_TOTAL', 'STATS_COMPANIES', 'STATS_REPOS'];
+  const unchanged = dynamicKeys.every((key) => readMarker(current['README.md'], key) === valuesEs[key]);
+  if (unchanged) {
+    console.log(`Sin cambios (${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s))`);
     return;
   }
 
-  for (const file of files) {
-    let content = current[file];
-    content = replaceMarker(content, 'STATS_TOTAL', fmt(total));
-    content = replaceMarker(content, 'STATS_SPLIT', split);
-    content = replaceMarker(content, 'STATS_DATE', dates[file]);
-    content = replaceMarker(content, 'STATS_DETAIL', detail);
-    fs.writeFileSync(file, content, 'utf8');
-    console.log(`${file}: ${fmt(total)} commits (${split}) al ${dates[file]}`);
+  for (const { path, values } of files) {
+    let content = current[path];
+    for (const [name, value] of Object.entries(values)) {
+      content = replaceMarker(content, name, value);
+    }
+    fs.writeFileSync(path, content, 'utf8');
+    console.log(`${path}: ${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s) al ${values.STATS_DATE}`);
   }
 }
 

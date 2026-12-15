@@ -43,15 +43,23 @@ Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos: elijo 
 
 ---
 
-### Impacto en el ERP privado
+### Contribución privada
 
-Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores. El código de la empresa es privado; este es el resumen de lo que construyo:
+Trabajo sobre repositorios privados de empresas; estos son los números reales de mi contribución en `main`, sumados a lo largo de mi experiencia. No aparecen en el gráfico de contribuciones.
 
-| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | 99 | 1,300+ | 100+ |
-|:---:|:---:|:---:|:---:|
-| **commits privados** en `main`<br/><sub><!-- STATS_SPLIT -->607 frontend · 844 backend<!-- /STATS_SPLIT --></sub> | **herramientas de negocio** de IA | **pruebas automatizadas** | **usuarios activos** en el ERP |
+| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | <!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --> | <!-- STATS_REPOS -->2<!-- /STATS_REPOS --> |
+|:---:|:---:|:---:|
+| **commits privados** en `main`<br/><sub>acumulados en repos privados</sub> | **empresas / proyectos**<br/><sub>contabilizados</sub> | **repositorios privados**<br/><sub>trackeados</sub> |
 
-> Conteo real al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** en la rama `main` de los repositorios privados del ERP (<!-- STATS_DETAIL -->607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->). No aparecen en el gráfico de contribuciones.
+> Contabilizado al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->ERP minero: 607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->. Al sumar nuevos repositorios o empresas, se agregan automáticamente a este total.
+
+### Experiencia actual · ERP minero
+
+Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores.
+
+| 99 | 1,300+ | 100+ |
+|:---:|:---:|:---:|
+| **herramientas de negocio** de IA | **pruebas automatizadas** | **usuarios activos** en el ERP |
 
 **Ecosistema:** frontend Angular 21 + PrimeNG + Capacitor (Android), API .NET 9 + EF Core/SQL Server, app móvil .NET MAUI 10, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
 
