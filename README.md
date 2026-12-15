@@ -67,9 +67,9 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
 <table align="center">
   <thead>
     <tr>
-      <th align="center"><!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --></th>
-      <th align="center"><!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --></th>
-      <th align="center"><!-- STATS_REPOS -->2<!-- /STATS_REPOS --></th>
+      <th align="center"><!-- STATS_TOTAL -->1,746<!-- /STATS_TOTAL --></th>
+      <th align="center"><!-- STATS_COMPANIES -->2<!-- /STATS_COMPANIES --></th>
+      <th align="center"><!-- STATS_REPOS -->6<!-- /STATS_REPOS --></th>
     </tr>
   </thead>
   <tbody>
@@ -81,7 +81,7 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
   </tbody>
 </table>
 
-> Contabilizado al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->ERP minero: 607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->. Al sumar nuevos repositorios o empresas, se agregan automáticamente a este total.
+> Contabilizado al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->ERP minero: 607 frontend Angular + 844 backend .NET + 51 asistente Electron + 2 automatización Python + 4 app móvil .NET MAUI · EducaKotlin: 238 app Android<!-- /STATS_DETAIL -->. Al sumar nuevos repositorios o empresas, se agregan automáticamente a este total.
 
 ### Experiencia actual · ERP minero
 
