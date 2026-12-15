@@ -167,7 +167,7 @@ API del tipo de cambio oficial PEN/USD desde SUNAT con respaldo automático en B
 </td>
 <td width="50%" valign="top">
 
-#### [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
+#### [claude-code-limiter-custom](https://github.com/rmm-01/claude-code-limiter-custom)
 Fork extendido de [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter): cuotas por usuario para una suscripción compartida de Claude Code, verificador de desinstalación, medición real de tokens y correcciones para Windows.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)

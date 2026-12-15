@@ -167,7 +167,7 @@ Official PEN/USD exchange rate API from SUNAT with automatic BCRP fallback and a
 </td>
 <td width="50%" valign="top">
 
-#### [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
+#### [claude-code-limiter-custom](https://github.com/rmm-01/claude-code-limiter-custom)
 Extended fork of [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter): per-user quotas for a shared Claude Code subscription, uninstall verifier, real token tracking and Windows fixes.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
