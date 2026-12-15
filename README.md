@@ -31,6 +31,19 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ---
 
+### IA con criterio, no vibecoding
+
+Uso IA como copiloto técnico, no como sustituto del criterio. Trabajo con **Claude (Claude Code)** y modelos como **DeepSeek a través de OpenCode**, eligiendo la herramienta según la tarea y evaluando cada propuesta antes de integrarla: leo el código, reviso el diff, ejecuto pruebas y verifico seguridad, rendimiento y mantenibilidad. La IA acelera la exploración y el borrador; las decisiones de arquitectura, la validación y la responsabilidad final son mías.
+
+| Lo que sí hago | Lo que no hago |
+|---|---|
+| Uso Claude y DeepSeek vía OpenCode como copilotos | Aceptar código sin leerlo ni entenderlo |
+| Elijo el modelo según la tarea y el contexto | Delegar decisiones de arquitectura a un modelo |
+| Reviso diffs, corro tests y valido seguridad | Pegar una respuesta sin probarla |
+| Uso IA para explorar, documentar y acelerar la entrega | Publicar sin revisión humana |
+
+---
+
 ### Impacto en el ERP privado
 
 Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores. El código de la empresa es privado; este es el resumen de lo que construyo:
@@ -191,6 +204,9 @@ Fork extendido de [howincodes/claude-code-limiter](https://github.com/howincodes
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
+![OpenCode](https://img.shields.io/badge/OpenCode-1F2937?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-374151?style=flat-square)
 ![Hangfire](https://img.shields.io/badge/Hangfire-374151?style=flat-square)
 ![xUnit](https://img.shields.io/badge/xUnit-374151?style=flat-square)
