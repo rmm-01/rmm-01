@@ -119,7 +119,7 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
 
 ### Portafolio
 
-Proyectos públicos, funcionales y con datos ficticios. **AulaNova, Nexo ERP, Nexo Asistente y Nexo Asistente ERP son versiones públicas de proyectos privados.** Cada tarjeta enlaza al repositorio con su demo y documentación.
+Proyectos públicos, funcionales y con datos ficticios. **AulaNova, Vulpex ERP, Vulpex Asistente y Vulpex Asistente ERP son versiones públicas de proyectos privados.** Cada tarjeta enlaza al repositorio con su demo y documentación.
 
 <table>
 <tr>
@@ -143,12 +143,12 @@ App Android de gestión académica con **Kotlin Multiplatform + Compose Multipla
 <td width="50%" valign="top">
 
 <p align="center">
-  <a href="https://github.com/rmm-01/nexo-erp">
-    <img src="https://raw.githubusercontent.com/rmm-01/nexo-erp/main/docs/demo.gif" alt="Demo de Nexo ERP" width="100%"/>
+  <a href="https://github.com/rmm-01/vulpex-erp">
+    <img src="https://raw.githubusercontent.com/rmm-01/vulpex-erp/main/docs/demo.gif" alt="Demo de Vulpex ERP" width="100%"/>
   </a>
 </p>
 
-#### [Nexo ERP](https://github.com/rmm-01/nexo-erp)
+#### [Vulpex ERP](https://github.com/rmm-01/vulpex-erp)
 ERP full-stack **Angular 22 + .NET 10 + SQLite**: ventas, compras, inventario, facturación con SUNAT simulada, manufactura, calidad, flota, RRHH, finanzas, auditoría y dashboard ejecutivo.
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
@@ -162,12 +162,12 @@ ERP full-stack **Angular 22 + .NET 10 + SQLite**: ventas, compras, inventario, f
 <td width="50%" valign="top">
 
 <p align="center">
-  <a href="https://github.com/rmm-01/nexo-asistente">
-    <img src="https://raw.githubusercontent.com/rmm-01/nexo-asistente/main/docs/demo.gif" alt="Demo de Nexo Asistente" width="100%"/>
+  <a href="https://github.com/rmm-01/vulpex-asistente">
+    <img src="https://raw.githubusercontent.com/rmm-01/vulpex-asistente/main/docs/demo.gif" alt="Demo de Vulpex Asistente" width="100%"/>
   </a>
 </p>
 
-#### [Nexo Asistente](https://github.com/rmm-01/nexo-asistente)
+#### [Vulpex Asistente](https://github.com/rmm-01/vulpex-asistente)
 Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas dinámicas, propuestas con aprobación, orbe flotante, notificaciones nativas y motor de demostración local.
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
@@ -178,12 +178,12 @@ Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas d
 <td width="50%" valign="top">
 
 <p align="center">
-  <a href="https://github.com/rmm-01/nexo-asistente-erp">
-    <img src="https://raw.githubusercontent.com/rmm-01/nexo-asistente-erp/main/docs/demo.gif" alt="Demo de Nexo Asistente ERP" width="100%"/>
+  <a href="https://github.com/rmm-01/vulpex-asistente-erp">
+    <img src="https://raw.githubusercontent.com/rmm-01/vulpex-asistente-erp/main/docs/demo.gif" alt="Demo de Vulpex Asistente ERP" width="100%"/>
   </a>
 </p>
 
-#### [Nexo Asistente ERP](https://github.com/rmm-01/nexo-asistente-erp)
+#### [Vulpex Asistente ERP](https://github.com/rmm-01/vulpex-asistente-erp)
 Asistente **ERP** con backend **.NET 10** y frontend **Angular 22**: tool-calling, 7 herramientas, SQL de solo lectura, streaming SSE y bandeja de propuestas con aprobación.
 
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
