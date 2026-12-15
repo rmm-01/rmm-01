@@ -119,7 +119,7 @@ Junior full stack developer on a **Peruvian mining ERP** with **100+ active user
 
 ### Portfolio
 
-Public, working projects with fictional data. Each card links to its repository with a demo and documentation.
+Public, working projects with fictional data. **AulaNova, Nexo ERP, Nexo Asistente and Nexo Asistente ERP are public versions of private projects.** Each card links to its repository with a demo and documentation.
 
 <table>
 <tr>

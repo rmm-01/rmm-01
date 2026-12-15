@@ -119,7 +119,7 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
 
 ### Portafolio
 
-Proyectos públicos, funcionales y con datos ficticios. Cada tarjeta enlaza al repositorio con su demo y documentación.
+Proyectos públicos, funcionales y con datos ficticios. **AulaNova, Nexo ERP, Nexo Asistente y Nexo Asistente ERP son versiones públicas de proyectos privados.** Cada tarjeta enlaza al repositorio con su demo y documentación.
 
 <table>
 <tr>
