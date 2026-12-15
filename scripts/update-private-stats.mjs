@@ -5,17 +5,15 @@
  *
  * Variables de entorno:
  *   STATS_TOKEN          PAT con lectura de los repositorios privados.
- *   PRIVATE_STATS_REPOS  Una línea por repo:
- *                        empresa_es|empresa_en|owner/repo|etiqueta_es|etiqueta_en
- *                        Ej.: ERP minero|Mining ERP|area-sistemas-deochryso/Gestor|Angular frontend|Angular frontend
+ *   PRIVATE_STATS_REPOS  Una línea por repo: empresa_es|empresa_en|owner/repo
+ *                        Ej.: ERP minero|Mining ERP|owner/repo
  *
  * Suma todos los repositorios privados configurados y actualiza:
- *   total de commits, cantidad de empresas/proyectos, cantidad de repositorios,
- *   desglose por empresa y fecha del último conteo.
+ *   total de commits, cantidad de empresas/proyectos, cantidad de repositorios y
+ *   la fecha de contabilizado (se refresca a diario aunque no cambien los conteos).
  *
- * Actualiza la fecha en cada ejecución diaria (si cambió el día) y los contadores
- * cuando cambian. Si el token pierde acceso a los repositorios privados, conserva
- * las últimas cifras y termina sin error para no generar avisos rojos tras una salida.
+ * Si el token pierde acceso a los repositorios privados, conserva las últimas cifras
+ * y termina sin error para no generar avisos rojos tras una salida de la organización.
  */
 
 import fs from 'node:fs';
@@ -39,12 +37,12 @@ const repos = reposRaw
   .map((line) => line.trim())
   .filter((line) => line && !line.startsWith('#'))
   .map((line) => {
-    const [companyEs, companyEn, fullName, labelEs, labelEn] = line.split('|').map((s) => s && s.trim());
+    const [companyEs, companyEn, fullName] = line.split('|').map((s) => s && s.trim());
     const [owner, repo] = (fullName || '').split('/');
-    if (!companyEs || !companyEn || !owner || !repo || !labelEs || !labelEn) {
+    if (!companyEs || !companyEn || !owner || !repo) {
       throw new Error(`Línea inválida en PRIVATE_STATS_REPOS: "${line}"`);
     }
-    return { companyEs, companyEn, owner, repo, labelEs, labelEn };
+    return { companyEs, companyEn, owner, repo };
   });
 
 if (!repos.length) {
@@ -93,10 +91,9 @@ async function graphql(query, variables = {}) {
 async function main() {
   const viewer = await graphql('query { viewer { id login } }');
   const viewerId = viewer.viewer.id;
-  const viewerLogin = viewer.viewer.login;
 
   const results = [];
-  for (const entry of repos) {
+  for (const [index, entry] of repos.entries()) {
     const data = await graphql(
       `query($owner: String!, $name: String!, $author: ID!) {
         repository(owner: $owner, name: $name) {
@@ -114,34 +111,16 @@ async function main() {
     );
     const repoData = data.repository;
     if (!repoData?.defaultBranchRef?.target) {
-      throw new AccessLostError(`${entry.owner}/${entry.repo} sin rama accesible`);
+      throw new AccessLostError(`repo ${index + 1} sin rama accesible`);
     }
     const count = repoData.defaultBranchRef.target.history.totalCount;
-    results.push({ ...entry, count, branch: repoData.defaultBranchRef.name });
-    console.log(`${entry.owner}/${entry.repo} (${viewerLogin} en ${repoData.defaultBranchRef.name}): ${count}`);
+    results.push({ ...entry, count });
+    console.log(`Repo ${index + 1} (${repoData.defaultBranchRef.name}): ${count} commits`);
   }
 
   const fmt = (n) => n.toLocaleString('en-US');
   const total = results.reduce((sum, r) => sum + r.count, 0);
   const companies = new Set(results.map((r) => r.companyEs));
-  const repoCount = results.length;
-
-  const groupByCompany = (field) => {
-    const groups = [];
-    for (const r of results) {
-      let group = groups.find((g) => g.name === r[field]);
-      if (!group) {
-        group = { name: r[field], items: [] };
-        groups.push(group);
-      }
-      group.items.push(r);
-    }
-    return groups;
-  };
-  const detailFor = (companyField, labelField) =>
-    groupByCompany(companyField)
-      .map((g) => `${g.name}: ${g.items.map((r) => `${fmt(r.count)} ${r[labelField]}`).join(' + ')}`)
-      .join(' · ');
 
   const limaDate = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'America/Lima',
@@ -165,21 +144,14 @@ async function main() {
   const valuesEs = {
     STATS_TOTAL: fmt(total),
     STATS_COMPANIES: fmt(companies.size),
-    STATS_REPOS: fmt(repoCount),
+    STATS_REPOS: fmt(results.length),
     STATS_DATE: `${day} de ${meses[month - 1]} de ${year}`,
-    STATS_DETAIL: detailFor('companyEs', 'labelEs'),
   };
   const valuesEn = {
     STATS_TOTAL: fmt(total),
     STATS_COMPANIES: fmt(companies.size),
-    STATS_REPOS: fmt(repoCount),
+    STATS_REPOS: fmt(results.length),
     STATS_DATE: `${mesesEn[month - 1]} ${day}, ${year}`,
-    STATS_DETAIL: detailFor('companyEn', 'labelEn'),
-  };
-
-  const readMarker = (content, name) => {
-    const m = content.match(new RegExp(`<!-- ${name} -->([\\s\\S]*?)<!-- /${name} -->`));
-    return m ? m[1].trim() : null;
   };
 
   const replaceMarker = (content, name, value) => {
@@ -203,12 +175,12 @@ async function main() {
     if (content !== original) {
       fs.writeFileSync(path, content, 'utf8');
       changed = true;
-      console.log(`${path}: ${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s) al ${values.STATS_DATE}`);
+      console.log(`${path}: ${fmt(total)} commits, ${results.length} repos, ${companies.size} empresa(s) al ${values.STATS_DATE}`);
     }
   }
 
   if (!changed) {
-    console.log(`Sin cambios (${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s))`);
+    console.log(`Sin cambios (${fmt(total)} commits, ${results.length} repos, ${companies.size} empresa(s))`);
   }
 }
 

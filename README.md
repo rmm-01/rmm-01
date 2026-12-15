@@ -81,7 +81,7 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
   </tbody>
 </table>
 
-> Contabilizado a **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->ERP minero: 607 frontend Angular + 844 backend .NET + 51 asistente Electron + 2 automatización Python + 4 app móvil .NET MAUI · EducaKotlin: 238 app Android<!-- /STATS_DETAIL -->.
+> Contabilizado al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->**.
 
 ### Experiencia actual · ERP minero
 
