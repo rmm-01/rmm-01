@@ -47,11 +47,11 @@ Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos: elijo 
 
 Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores. El código de la empresa es privado; este es el resumen de lo que construyo:
 
-| 1,451 | 99 | 1,300+ | 100+ |
+| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | 99 | 1,300+ | 100+ |
 |:---:|:---:|:---:|:---:|
-| **commits privados** en `main`<br/><sub>607 frontend · 844 backend</sub> | **herramientas de negocio** de IA | **pruebas automatizadas** | **usuarios activos** en el ERP |
+| **commits privados** en `main`<br/><sub><!-- STATS_SPLIT -->607 frontend · 844 backend<!-- /STATS_SPLIT --></sub> | **herramientas de negocio** de IA | **pruebas automatizadas** | **usuarios activos** en el ERP |
 
-> Conteo real al **15 de diciembre de 2026** en la rama `main` de los repositorios privados del ERP (607 Angular frontend + 844 .NET 9 / Node.js backend). No aparecen en el gráfico de contribuciones.
+> Conteo real al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** en la rama `main` de los repositorios privados del ERP (<!-- STATS_DETAIL -->607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->). No aparecen en el gráfico de contribuciones.
 
 **Ecosistema:** frontend Angular 21 + PrimeNG + Capacitor (Android), API .NET 9 + EF Core/SQL Server, app móvil .NET MAUI 10, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
 

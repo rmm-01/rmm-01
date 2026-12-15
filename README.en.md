@@ -47,11 +47,11 @@ I use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots: I choo
 
 Junior full stack developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers. The company code is private; this is a summary of what I build:
 
-| 1,451 | 99 | 1,300+ | 100+ |
+| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | 99 | 1,300+ | 100+ |
 |:---:|:---:|:---:|:---:|
-| **private commits** on `main`<br/><sub>607 frontend · 844 backend</sub> | **AI business tools** | **automated tests** | **active ERP users** |
+| **private commits** on `main`<br/><sub><!-- STATS_SPLIT -->607 frontend · 844 backend<!-- /STATS_SPLIT --></sub> | **AI business tools** | **automated tests** | **active ERP users** |
 
-> Actual count as of **December 15, 2026** on the `main` branch of the private ERP repositories (607 Angular frontend + 844 .NET 9 / Node.js backend). They do not show in the contribution graph.
+> Actual count as of **<!-- STATS_DATE -->December 15, 2026<!-- /STATS_DATE -->** on the `main` branch of the private ERP repositories (<!-- STATS_DETAIL -->607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->). They do not show in the contribution graph.
 
 **Ecosystem:** Angular 21 + PrimeNG + Capacitor (Android) frontend, .NET 9 + EF Core/SQL Server API, .NET MAUI 10 mobile app, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
 
