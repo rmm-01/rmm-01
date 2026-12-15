@@ -13,9 +13,9 @@
  *   total de commits, cantidad de empresas/proyectos, cantidad de repositorios,
  *   desglose por empresa y fecha del último conteo.
  *
- * Solo modifica el README cuando cambia algún valor, para no crear un commit diario
- * sin actividad. Si el token pierde acceso a los repositorios privados, conserva las
- * últimas cifras y termina sin error para no generar avisos rojos tras una salida.
+ * Actualiza la fecha en cada ejecución diaria (si cambió el día) y los contadores
+ * cuando cambian. Si el token pierde acceso a los repositorios privados, conserva
+ * las últimas cifras y termina sin error para no generar avisos rojos tras una salida.
  */
 
 import fs from 'node:fs';
@@ -192,22 +192,23 @@ async function main() {
     { path: 'README.md', values: valuesEs },
     { path: 'README.en.md', values: valuesEn },
   ];
-  const current = Object.fromEntries(files.map((f) => [f.path, fs.readFileSync(f.path, 'utf8')]));
-
-  const dynamicKeys = ['STATS_TOTAL', 'STATS_COMPANIES', 'STATS_REPOS'];
-  const unchanged = dynamicKeys.every((key) => readMarker(current['README.md'], key) === valuesEs[key]);
-  if (unchanged) {
-    console.log(`Sin cambios (${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s))`);
-    return;
-  }
+  let changed = false;
 
   for (const { path, values } of files) {
-    let content = current[path];
+    const original = fs.readFileSync(path, 'utf8');
+    let content = original;
     for (const [name, value] of Object.entries(values)) {
       content = replaceMarker(content, name, value);
     }
-    fs.writeFileSync(path, content, 'utf8');
-    console.log(`${path}: ${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s) al ${values.STATS_DATE}`);
+    if (content !== original) {
+      fs.writeFileSync(path, content, 'utf8');
+      changed = true;
+      console.log(`${path}: ${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s) al ${values.STATS_DATE}`);
+    }
+  }
+
+  if (!changed) {
+    console.log(`Sin cambios (${fmt(total)} commits, ${repoCount} repos, ${companies.size} empresa(s))`);
   }
 }
 

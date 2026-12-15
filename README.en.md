@@ -81,7 +81,7 @@ I work on private company repositories; these are the real numbers of my contrib
   </tbody>
 </table>
 
-> Counted as of **<!-- STATS_DATE -->December 15, 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->Mining ERP: 607 Angular frontend + 844 .NET backend + 51 Electron assistant + 2 Python automation + 4 .NET MAUI mobile app · EducaKotlin: 238 Android app<!-- /STATS_DETAIL -->. New repositories or companies are added to this total automatically.
+> Counted as of **<!-- STATS_DATE -->December 15, 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->Mining ERP: 607 Angular frontend + 844 .NET backend + 51 Electron assistant + 2 Python automation + 4 .NET MAUI mobile app · EducaKotlin: 238 Android app<!-- /STATS_DETAIL -->.
 
 ### Current experience · Mining ERP
 
