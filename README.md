@@ -33,13 +33,30 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ### IA con criterio
 
-Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos: elijo el modelo según la tarea y valido cada propuesta con revisión de código, pruebas y criterio de seguridad antes de integrarla.
+Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos principales; de vez en cuando experimento con otros modelos (GLM, Muse, Big Pickle, etc.). Elijo el modelo según la tarea y valido cada propuesta con revisión de código, pruebas y criterio de seguridad antes de integrarla.
 
-| Lo que se busca | Lo que se evita |
-|---|---|
-| Elegir el modelo según la tarea | Aceptar código sin leerlo |
-| Revisar el diff y ejecutar pruebas | Delegar decisiones de arquitectura |
-| Mantener criterio de seguridad y rendimiento | Publicar sin revisión humana |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Lo que se busca</th>
+      <th align="center">Lo que se evita</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Elegir el modelo según la tarea</td>
+      <td align="center">Aceptar código sin leerlo</td>
+    </tr>
+    <tr>
+      <td align="center">Revisar el diff y ejecutar pruebas</td>
+      <td align="center">Delegar decisiones de arquitectura</td>
+    </tr>
+    <tr>
+      <td align="center">Mantener criterio de seguridad y rendimiento</td>
+      <td align="center">Publicar sin revisión humana</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -47,9 +64,22 @@ Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos: elijo 
 
 Trabajo sobre repositorios privados de empresas; estos son los números reales de mi contribución en `main`, sumados a lo largo de mi experiencia. No aparecen en el gráfico de contribuciones.
 
-| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | <!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --> | <!-- STATS_REPOS -->2<!-- /STATS_REPOS --> |
-|:---:|:---:|:---:|
-| **commits privados** en `main`<br/><sub>acumulados en repos privados</sub> | **empresas / proyectos**<br/><sub>contabilizados</sub> | **repositorios privados**<br/><sub>trackeados</sub> |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center"><!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --></th>
+      <th align="center"><!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --></th>
+      <th align="center"><!-- STATS_REPOS -->2<!-- /STATS_REPOS --></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>commits privados</strong> en <code>main</code><br/><sub>acumulados en repos privados</sub></td>
+      <td align="center"><strong>empresas / proyectos</strong><br/><sub>contabilizados</sub></td>
+      <td align="center"><strong>repositorios privados</strong><br/><sub>trackeados</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 > Contabilizado al **<!-- STATS_DATE -->15 de diciembre de 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->ERP minero: 607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->. Al sumar nuevos repositorios o empresas, se agregan automáticamente a este total.
 
@@ -57,9 +87,22 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
 
 Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores.
 
-| 99 | 1,300+ | 100+ |
-|:---:|:---:|:---:|
-| **herramientas de negocio** de IA | **pruebas automatizadas** | **usuarios activos** en el ERP |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">99</th>
+      <th align="center">1,300+</th>
+      <th align="center">100+</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>herramientas de negocio</strong> de IA</td>
+      <td align="center"><strong>pruebas automatizadas</strong></td>
+      <td align="center"><strong>usuarios activos</strong> en el ERP</td>
+    </tr>
+  </tbody>
+</table>
 
 **Ecosistema:** frontend Angular 21 + PrimeNG + Capacitor (Android), API .NET 9 + EF Core/SQL Server, app móvil .NET MAUI 10, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
 

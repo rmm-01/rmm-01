@@ -33,13 +33,30 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ### AI with judgment
 
-I use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots: I choose the model for the task and validate every suggestion with code review, tests and security judgment before integrating it.
+I mainly use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots, and occasionally experiment with other models (GLM, Muse, Big Pickle, etc.). I choose the model for the task and validate every suggestion with code review, tests and security judgment before integrating it.
 
-| What to aim for | What to avoid |
-|---|---|
-| Pick the model based on the task | Accepting code without reading it |
-| Review the diff and run tests | Delegating architecture decisions |
-| Keep security and performance judgment | Shipping without human review |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">What to aim for</th>
+      <th align="center">What to avoid</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Pick the model based on the task</td>
+      <td align="center">Accepting code without reading it</td>
+    </tr>
+    <tr>
+      <td align="center">Review the diff and run tests</td>
+      <td align="center">Delegating architecture decisions</td>
+    </tr>
+    <tr>
+      <td align="center">Keep security and performance judgment</td>
+      <td align="center">Shipping without human review</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -47,9 +64,22 @@ I use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots: I choo
 
 I work on private company repositories; these are the real numbers of my contribution on `main`, accumulated across my experience. They do not show in the contribution graph.
 
-| <!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --> | <!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --> | <!-- STATS_REPOS -->2<!-- /STATS_REPOS --> |
-|:---:|:---:|:---:|
-| **private commits** on `main`<br/><sub>accumulated across private repos</sub> | **companies / projects**<br/><sub>tracked</sub> | **private repositories**<br/><sub>tracked</sub> |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center"><!-- STATS_TOTAL -->1,451<!-- /STATS_TOTAL --></th>
+      <th align="center"><!-- STATS_COMPANIES -->1<!-- /STATS_COMPANIES --></th>
+      <th align="center"><!-- STATS_REPOS -->2<!-- /STATS_REPOS --></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>private commits</strong> on <code>main</code><br/><sub>accumulated across private repos</sub></td>
+      <td align="center"><strong>companies / projects</strong><br/><sub>tracked</sub></td>
+      <td align="center"><strong>private repositories</strong><br/><sub>tracked</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 > Counted as of **<!-- STATS_DATE -->December 15, 2026<!-- /STATS_DATE -->** — <!-- STATS_DETAIL -->Mining ERP: 607 Angular frontend + 844 .NET 9 / Node.js backend<!-- /STATS_DETAIL -->. New repositories or companies are added to this total automatically.
 
@@ -57,9 +87,22 @@ I work on private company repositories; these are the real numbers of my contrib
 
 Junior full stack developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers.
 
-| 99 | 1,300+ | 100+ |
-|:---:|:---:|:---:|
-| **AI business tools** | **automated tests** | **active ERP users** |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">99</th>
+      <th align="center">1,300+</th>
+      <th align="center">100+</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>AI business tools</strong></td>
+      <td align="center"><strong>automated tests</strong></td>
+      <td align="center"><strong>active ERP users</strong></td>
+    </tr>
+  </tbody>
+</table>
 
 **Ecosystem:** Angular 21 + PrimeNG + Capacitor (Android) frontend, .NET 9 + EF Core/SQL Server API, .NET MAUI 10 mobile app, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
 
