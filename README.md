@@ -94,7 +94,7 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
   <tbody>
     <tr>
       <td align="center"><strong>herramientas de negocio</strong> de IA</td>
-      <td align="center"><strong>pruebas automatizadas</strong></td>
+      <td align="center"><strong>casos de prueba automatizados</strong></td>
       <td align="center"><strong>usuarios activos</strong> en el ERP</td>
     </tr>
   </tbody>
@@ -102,14 +102,14 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
 
 **Ecosistema:** frontend Angular 21 + PrimeNG, app de escritorio Electron, API .NET 9 + EF Core/SQL Server, app móvil .NET MAUI 10, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
 
-- **Asistente de IA para el ERP**, de prototipo a producción: **190 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye un arnés de evaluación con preguntas de regresión por rol.
-- **Puente de agentes en Node.js (SSE + MCP)**: mantengo y extiendo el puente que valida JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de corta duración, con cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
+- **Asistente de IA para el ERP**, de prototipo a producción: **190 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye un arnés de evaluación con preguntas reales de regresión ejecutadas con el perfil de cada usuario.
+- **Puente de agentes en Node.js (SSE + MCP)**: mantengo y extiendo el puente que valida JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de 10 minutos, con cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
 - **App de escritorio del asistente (Electron)**: chat compacto/expandible, orbe flotante con globo y sonido, bandeja de Windows, notificaciones nativas, atajos globales, adjuntos por arrastre, voz y actualización automática; integrada con el mismo backend y frontend del ERP.
 - **Backend .NET 9 (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: trabajo en módulos de comercial, logística, almacén, planta, producción, geología, laboratorio, transporte, asistencia y facturación, con PDF/Excel, Azure Blob y JWT por roles; optimización de consultas N+1 en procesos críticos.
-- **Facturación electrónica y GRE SUNAT**: comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows en .NET 9 para los buzones SUNAT SOL y SUNAFIL con reintentos, alertas y jobs de Hangfire.
-- **Colaboración en automatización de laboratorio (Python)**: participé en el vigilante que procesa informes de laboratorios externos (SGS, AHK, Bureau Veritas) y deriva los casos dudosos a revisión humana.
-- **Frontend Angular 21 + PrimeNG**: desarrollo y evolución del asistente en la web (chat, dictado/voz, tablas, propuestas y panel de administración), integración en tiempo real con SignalR y mejoras en módulos de comercial, asistencia y facturación; app móvil complementaria en .NET MAUI 10, donde integré la respuesta por voz y corregí flujos Android.
-- **Calidad**: pruebas automatizadas en backend (xUnit) y frontend (Karma/Jasmine), más un arnés de evaluación del asistente con preguntas de regresión por rol y pruebas de inyección de prompts.
+- **Facturación electrónica y GRE SUNAT**: comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows independientes en .NET 9 para los buzones SUNAT SOL y SUNAFIL (reintentos y vigilancia de salud), con jobs de Hangfire en la API para notificaciones y sincronizaciones programadas.
+- **Colaboración en automatización de laboratorio (Python)**: colaboré puntualmente en el vigilante de correos que procesa informes de laboratorios externos (SGS, AHK, Bureau Veritas) y deja los casos dudosos para revisión humana.
+- **Frontend Angular 21 + PrimeNG**: desarrollo y evolución del asistente en la web (chat, dictado/voz, tablas, propuestas y panel de administración), integración en tiempo real con SignalR (chat y streaming del asistente) y mejoras en módulos de comercial, asistencia y facturación; el stack del equipo incluye una app móvil complementaria en .NET MAUI 10.
+- **Calidad**: pruebas automatizadas en backend (xUnit) y frontend (Karma/Jasmine), examen de regresión del asistente con preguntas reales y el perfil/rol de cada usuario, y pruebas de inyección de instrucciones ocultas en datos.
 
 ### Proyecto privado · App Android educativa
 
