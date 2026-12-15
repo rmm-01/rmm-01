@@ -1,0 +1,231 @@
+<div align="center">
+
+[Español](README.md) · **English**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:A78BFA,100:22D3EE&height=200&section=header&text=Ricardo%20Mendoza&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Junior%20Full%20Stack%20Developer%20%7C%20Systems%20Engineering&descSize=16&descAlignY=55&descColor=E2E8F0&animation=fadeIn" width="100%"/>
+
+<div align="center">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Junior+Full+Stack+Developer;.NET+%7C+Angular+%7C+Node.js;Building+LLM+agents+with+tool-calling;ERP+%2B+SUNAT+electronic+invoicing" alt="Typing SVG" /></a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ricardo-mendoza-marcacuzco)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricardor.mendozam@gmail.com)
+![Lima](https://img.shields.io/badge/Lima,%20Per%C3%BA-1F2937?style=for-the-badge&logo=googlemaps&logoColor=22D3EE)
+
+</div>
+
+---
+
+### About me
+
+```yaml
+name: Ricardo Mendoza
+location: "Lima, Peru"
+current_role: "Junior Full Stack Developer @ ARMATTURA S.A.C. (since Apr 2026)"
+education: "BSc in Computer Systems Engineering - UPN"
+languages: ["Spanish (Native)", "English (B2)"]
+focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
+```
+
+---
+
+### Impact on the private ERP
+
+Junior full stack developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers. The company code is private; this is a summary of what I build:
+
+| 1,451 | 99 | 1,300+ | 100+ |
+|:---:|:---:|:---:|:---:|
+| **private commits** on `main`<br/><sub>607 frontend · 844 backend</sub> | **AI business tools** | **automated tests** | **active ERP users** |
+
+> Actual count as of **December 15, 2026** on the `main` branch of the private ERP repositories (607 Angular frontend + 844 .NET 9 / Node.js backend). They do not show in the contribution graph.
+
+**Ecosystem:** Angular 21 + PrimeNG + Capacitor (Android) frontend, .NET 9 + EF Core/SQL Server API, .NET MAUI 10 mobile app, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
+
+- **AI assistant for the ERP**, from prototype to production: **99 business tools** over read-only SQL, per-profile access (admin, commercial, accounting), PDF reading, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts. Includes an evaluation harness with role-based regression questions.
+- **Agent bridge in Node.js (SSE + MCP)**: validates JWT against the API, runs Claude Code with MCP tools and short-lived agent tokens, concurrency queue (5 simultaneous answers), memory across conversations and an admin/model console.
+- **.NET 9 backend (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: commercial, logistics, warehouse, plant, production, geology, laboratory, transport, HR/attendance and invoicing modules, with PDF/Excel, Azure Blob and role-based JWT. Removed N+1 queries in critical processes.
+- **Electronic invoicing and GRE for SUNAT**: invoices, credit/debit notes, dispatch guides, withholdings/certificates, payment declarations and reports; .NET 9 Windows services for SUNAT SOL and SUNAFIL inboxes with retries, alerts and Hangfire jobs, plus a weighbridge bridge (ODBC/Access) for industrial weighing integration.
+- **Python laboratory automation**: reads DKIM-verified emails from external labs (SGS, AHK, Bureau Veritas), extracts and validates assay values from PDFs, uploads to the ERP automatically only when everything matches, and sends uncertain cases to human review.
+- **Angular 21 + PrimeNG + Capacitor frontend**: adoption of signals/OnPush and modern control flow, lazy modules for commercial, logistics, warehouse, production, plant, geology, laboratory, transport, HR, invoicing and tasks; companion .NET MAUI 10 mobile app.
+- **Quality**: **1,300+ automated tests** (143 files), an AI assistant regression exam per role and a **GitHub Actions** workflow on every push.
+
+---
+
+### Portfolio
+
+Public, working projects with fictional data. Each card links to its repository with a demo and documentation.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/aulanova">
+    <img src="https://raw.githubusercontent.com/rmm-01/aulanova/main/docs/demo.gif" alt="AulaNova demo" width="122"/>
+  </a>
+</p>
+
+#### [AulaNova](https://github.com/rmm-01/aulanova)
+Android academic management app built with **Kotlin Multiplatform + Compose Multiplatform**: role-based home, attendance, grades, schedule, course content, messaging/forum and a local demo mode without a backend.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Compose](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
+![Room](https://img.shields.io/badge/Room%20KMP-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/nexo-erp">
+    <img src="https://raw.githubusercontent.com/rmm-01/nexo-erp/main/docs/demo.gif" alt="Nexo ERP demo" width="100%"/>
+  </a>
+</p>
+
+#### [Nexo ERP](https://github.com/rmm-01/nexo-erp)
+Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, inventory, invoicing with simulated SUNAT, manufacturing, quality, fleet, HR, finance, auditing and executive dashboard.
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-374151?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/nexo-asistente">
+    <img src="https://raw.githubusercontent.com/rmm-01/nexo-asistente/main/docs/demo.gif" alt="Nexo Asistente demo" width="100%"/>
+  </a>
+</p>
+
+#### [Nexo Asistente](https://github.com/rmm-01/nexo-asistente)
+**Windows + Electron** desktop assistant: chat with SSE streaming, dynamic tables, proposals with approval, floating orb, native notifications and a local demo engine.
+
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/nexo-asistente-erp">
+    <img src="https://raw.githubusercontent.com/rmm-01/nexo-asistente-erp/main/docs/demo.gif" alt="Nexo Asistente ERP demo" width="100%"/>
+  </a>
+</p>
+
+#### [Nexo Asistente ERP](https://github.com/rmm-01/nexo-asistente-erp)
+**ERP** assistant with a **.NET 10** backend and **Angular 22** frontend: tool-calling, 7 tools, read-only SQL, SSE streaming and a proposal inbox with approval.
+
+![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+### More projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [gre-xml-pe](https://github.com/rmm-01/gre-xml-pe)
+SUNAT Electronic Dispatch Guide XML generator (UBL 2.1) with XSD validation, digital signature and a simulated SUNAT that answers like the real one.
+
+![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![UBL](https://img.shields.io/badge/UBL%202.1-374151?style=flat-square)
+![SUNAT](https://img.shields.io/badge/SUNAT-374151?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+#### [consulta-ruc-pe](https://github.com/rmm-01/consulta-ruc-pe)
+RUC/DNI lookup API with local check-digit validation, caching, and clear errors when the upstream service fails.
+
+![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-374151?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [tipo-cambio-pe](https://github.com/rmm-01/tipo-cambio-pe)
+Official PEN/USD exchange rate API from SUNAT with automatic BCRP fallback and a daily history in SQLite.
+
+![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+#### [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
+Extended fork of [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter): per-user quotas for a shared Claude Code subscription, uninstall verifier, real token tracking and Windows fixes.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+---
+
+### Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,ts,js,kotlin,py,dotnet,nodejs,angular&theme=dark" alt="Languages and frameworks"/>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=androidstudio,azure,githubactions,git,visualstudio,vscode,postman&theme=dark" alt="Tools and cloud"/>
+<br/><br/>
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-374151?style=flat-square)
+![Hangfire](https://img.shields.io/badge/Hangfire-374151?style=flat-square)
+![xUnit](https://img.shields.io/badge/xUnit-374151?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+</div>
+
+---
+
+### Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rmm-01/rmm-01/main/github-metrics-base.svg" alt="GitHub Stats"/>
+
+<img src="https://raw.githubusercontent.com/rmm-01/rmm-01/main/github-metrics-languages.svg" alt="Most Used Languages"/>
+
+<img src="https://raw.githubusercontent.com/rmm-01/rmm-01/main/github-metrics-isocalendar.svg" alt="Isometric Contributions"/>
+
+</div>
+
+---
+
+### Certifications
+
+<div align="center">
+
+![Claude](https://img.shields.io/badge/Claude%20with%20the%20Anthropic%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Azure AI](https://img.shields.io/badge/Azure%20AI%20Essentials-0078D4?style=for-the-badge)
+![PCAP](https://img.shields.io/badge/PCAP%3A%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<br/>
+![Big Data](https://img.shields.io/badge/Big%20Data%20Analyst-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Intro%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/CCNA%3A%20Intro%20to%20Networks-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:A78BFA&height=100&section=footer" width="100%"/>

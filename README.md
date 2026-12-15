@@ -1,8 +1,14 @@
+<div align="center">
+
+**Español** · [English](README.en.md)
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:A78BFA,100:22D3EE&height=200&section=header&text=Ricardo%20Mendoza&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Junior%20Full%20Stack%20Developer%20%7C%20Systems%20Engineering&descSize=16&descAlignY=55&descColor=E2E8F0&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Junior+Full+Stack+Developer;.NET+9+%7C+Angular+%7C+Node.js;Building+LLM+agents+with+tool-calling;ERP+%2B+SUNAT+electronic+invoicing" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Junior+Full+Stack+Developer;.NET+%7C+Angular+%7C+Node.js;Building+LLM+agents+with+tool-calling;ERP+%2B+SUNAT+electronic+invoicing" alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ricardo-mendoza-marcacuzco)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricardor.mendozam@gmail.com)
@@ -12,7 +18,7 @@
 
 ---
 
-### &lt;/&gt; About Me
+### Sobre mí
 
 ```yaml
 name: Ricardo Mendoza
@@ -25,74 +31,147 @@ focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)"
 
 ---
 
-### >_ What I currently work on
+### Impacto en el ERP privado
 
-Junior full stack developer on a Peruvian ERP with **100+ active users**, in a team of 5 developers. The code is private, so here is a summary:
+Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores. El código de la empresa es privado; este es el resumen de lo que construyo:
 
-- **AI assistant for the ERP**, from prototype to production: **99 business tools** over read-only SQL, per-profile access (sales, accounting, admin), voice input, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts.
-- **Agent bridge in Node.js**: SSE streaming, JWT, tools over **MCP**, a concurrency queue and memory across conversations. UI in **Angular + TypeScript**.
-- **1,300+ automated tests** (143 files) and a **GitHub Actions** workflow on every push.
-- **Electronic invoicing and dispatch guides (GRE) for SUNAT**: accepted invoices and guides, transfer reasons and rejection handling.
-- **Windows services in .NET 9** for the SUNAT SOL and SUNAFIL inboxes: polling, retries and alerts when sync stops. Hangfire jobs for the SUNAT electronic inbox.
-- **Performance**: removed N+1 queries in critical processes.
+| 1,451 | 99 | 1,300+ | 100+ |
+|:---:|:---:|:---:|:---:|
+| **commits privados** en `main`<br/><sub>607 frontend · 844 backend</sub> | **herramientas de negocio** de IA | **pruebas automatizadas** | **usuarios activos** en el ERP |
 
-> [!NOTE]
-> 1,389 commits on the main branch of the private ERP repositories (598 Angular frontend, 791 .NET 9 / Node.js backend) as of December 2026. They do not show in the contribution graph.
+> Conteo real al **15 de diciembre de 2026** en la rama `main` de los repositorios privados del ERP (607 Angular frontend + 844 .NET 9 / Node.js backend). No aparecen en el gráfico de contribuciones.
+
+**Ecosistema:** frontend Angular 21 + PrimeNG + Capacitor (Android), API .NET 9 + EF Core/SQL Server, app móvil .NET MAUI 10, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
+
+- **Asistente de IA para el ERP**, de prototipo a producción: **99 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye un arnés de evaluación con preguntas de regresión por rol.
+- **Puente de agentes en Node.js (SSE + MCP)**: valida JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de corta duración, cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
+- **Backend .NET 9 (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: módulos de comercial, logística, almacén, planta, producción, geología, laboratorio, transporte, RRHH/asistencia y facturación, con PDF/Excel, Azure Blob y JWT por roles. Eliminación de consultas N+1 en procesos críticos.
+- **Facturación electrónica y GRE SUNAT**: comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows en .NET 9 para los buzones SUNAT SOL y SUNAFIL con reintentos, alertas y jobs de Hangfire, más un puente de balanza (ODBC/Access) para integrar pesaje industrial.
+- **Automatización Python de laboratorio**: lee correos verificados por DKIM de laboratorios externos (SGS, AHK, Bureau Veritas), extrae y valida leyes desde PDFs, carga automáticamente en el ERP solo cuando todo coincide y deriva lo dudoso a revisión humana.
+- **Frontend Angular 21 + PrimeNG + Capacitor**: adopción de signals/OnPush y control flow moderno, módulos lazy de comercial, logística, almacén, producción, planta, geología, laboratorio, transporte, RRHH, facturación y tareas; app móvil complementaria en .NET MAUI 10.
+- **Calidad**: **1,300+ pruebas automatizadas** (143 archivos), examen de regresión del asistente por perfil y workflow de **GitHub Actions** en cada push.
 
 ---
 
-### [ ] Featured Projects
+### Portafolio
+
+Proyectos públicos, funcionales y con datos ficticios. Cada tarjeta enlaza al repositorio con su demo y documentación.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/aulanova">
+    <img src="https://raw.githubusercontent.com/rmm-01/aulanova/main/docs/demo.gif" alt="Demo de AulaNova" width="122"/>
+  </a>
+</p>
+
+#### [AulaNova](https://github.com/rmm-01/aulanova)
+App Android de gestión académica con **Kotlin Multiplatform + Compose Multiplatform**: inicio por rol, asistencia, calificaciones, horario, contenido, mensajería/foro y modo demo local sin backend.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Compose](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
+![Room](https://img.shields.io/badge/Room%20KMP-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/nexo-erp">
+    <img src="https://raw.githubusercontent.com/rmm-01/nexo-erp/main/docs/demo.gif" alt="Demo de Nexo ERP" width="100%"/>
+  </a>
+</p>
+
+#### [Nexo ERP](https://github.com/rmm-01/nexo-erp)
+ERP full-stack **Angular 22 + .NET 10 + SQLite**: ventas, compras, inventario, facturación con SUNAT simulada, manufactura, calidad, flota, RRHH, finanzas, auditoría y dashboard ejecutivo.
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-374151?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/nexo-asistente">
+    <img src="https://raw.githubusercontent.com/rmm-01/nexo-asistente/main/docs/demo.gif" alt="Demo de Nexo Asistente" width="100%"/>
+  </a>
+</p>
+
+#### [Nexo Asistente](https://github.com/rmm-01/nexo-asistente)
+Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas dinámicas, propuestas con aprobación, orbe flotante, notificaciones nativas y motor de demostración local.
+
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+<p align="center">
+  <a href="https://github.com/rmm-01/nexo-asistente-erp">
+    <img src="https://raw.githubusercontent.com/rmm-01/nexo-asistente-erp/main/docs/demo.gif" alt="Demo de Nexo Asistente ERP" width="100%"/>
+  </a>
+</p>
+
+#### [Nexo Asistente ERP](https://github.com/rmm-01/nexo-asistente-erp)
+Asistente **ERP** con backend **.NET 10** y frontend **Angular 22**: tool-calling, 7 herramientas, SQL de solo lectura, streaming SSE y bandeja de propuestas con aprobación.
+
+![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+### Más proyectos
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 #### [gre-xml-pe](https://github.com/rmm-01/gre-xml-pe)
-Builds SUNAT Electronic Dispatch Guide XML (UBL 2.1) with XSD validation, digital signature and a simulated SUNAT that answers like the real one.
+Generador de XML UBL 2.1 para la Guía de Remisión Electrónica (SUNAT) con validación XSD, firma digital y SUNAT simulada que responde como la real.
 
 ![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![UBL](https://img.shields.io/badge/UBL%202.1-374151?style=flat-square)
+![SUNAT](https://img.shields.io/badge/SUNAT-374151?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-#### [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
-Extended fork of [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter): per-user quotas for a shared Claude Code subscription, uninstall verifier, real token tracking and Windows fixes.
+#### [consulta-ruc-pe](https://github.com/rmm-01/consulta-ruc-pe)
+API de consulta de RUC y DNI con validación local de dígito verificador, caché y errores claros cuando falla el servicio upstream.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-374151?style=flat-square)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [consulta-ruc-pe](https://github.com/rmm-01/consulta-ruc-pe)
-RUC/DNI lookup API with local check-digit validation, caching, and clear errors when the upstream service fails.
-
-![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![REST](https://img.shields.io/badge/REST%20API-374151?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
 #### [tipo-cambio-pe](https://github.com/rmm-01/tipo-cambio-pe)
-Official PEN/USD exchange rate API from SUNAT with automatic BCRP fallback and a daily history in SQLite.
+API del tipo de cambio oficial PEN/USD desde SUNAT con respaldo automático en BCRP e historial diario en SQLite.
 
 ![.NET](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-#### Android App <sub>(private)</sub>
-Native Android client for a multi-role management platform: attendance, schedules, messaging, forum and video calls. In closed testing on Google Play.
+#### [claude-code-limiter](https://github.com/rmm-01/claude-code-limiter-con-verificador-uninstall)
+Fork extendido de [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter): cuotas por usuario para una suscripción compartida de Claude Code, verificador de desinstalación, medición real de tokens y correcciones para Windows.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 </td>
 </tr>
@@ -100,7 +179,7 @@ Native Android client for a multi-role management platform: attendance, schedule
 
 ---
 
-### { } Tech Stack
+### Stack
 
 <div align="center">
 
@@ -109,8 +188,8 @@ Native Android client for a multi-role management platform: attendance, schedule
 <img src="https://skillicons.dev/icons?i=androidstudio,azure,githubactions,git,visualstudio,vscode,postman&theme=dark" alt="Tools and cloud"/>
 <br/><br/>
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-374151?style=flat-square)
 ![Hangfire](https://img.shields.io/badge/Hangfire-374151?style=flat-square)
@@ -121,7 +200,7 @@ Native Android client for a multi-role management platform: attendance, schedule
 
 ---
 
-### ~ Stats & Activity
+### Actividad
 
 <div align="center">
 
@@ -135,7 +214,7 @@ Native Android client for a multi-role management platform: attendance, schedule
 
 ---
 
-### * Certifications
+### Certificaciones
 
 <div align="center">
 
