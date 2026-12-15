@@ -81,13 +81,13 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
 
 ### Experiencia actual · ERP minero
 
-Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores.
+Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores. El código es privado; este es el resumen de mi experiencia y del stack en el que trabajo:
 
 <table align="center">
   <thead>
     <tr>
-      <th align="center">99</th>
-      <th align="center">1,300+</th>
+      <th align="center">190</th>
+      <th align="center">30,000+</th>
       <th align="center">100+</th>
     </tr>
   </thead>
@@ -102,13 +102,13 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
 
 **Ecosistema:** frontend Angular 21 + PrimeNG, API .NET 9 + EF Core/SQL Server, app móvil .NET MAUI 10, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
 
-- **Asistente de IA para el ERP**, de prototipo a producción: **99 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye un arnés de evaluación con preguntas de regresión por rol.
-- **Puente de agentes en Node.js (SSE + MCP)**: valida JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de corta duración, cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
-- **Backend .NET 9 (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: módulos de comercial, logística, almacén, planta, producción, geología, laboratorio, transporte, RRHH/asistencia y facturación, con PDF/Excel, Azure Blob y JWT por roles. Eliminación de consultas N+1 en procesos críticos.
-- **Facturación electrónica y GRE SUNAT**: comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows en .NET 9 para los buzones SUNAT SOL y SUNAFIL con reintentos, alertas y jobs de Hangfire, más un puente de balanza (ODBC/Access) para integrar pesaje industrial.
+- **Asistente de IA para el ERP**, de prototipo a producción: **190 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye un arnés de evaluación con preguntas de regresión por rol.
+- **Puente de agentes en Node.js (SSE + MCP)**: mantengo y extiendo el puente que valida JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de corta duración, con cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
+- **Backend .NET 9 (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: trabajo en módulos de comercial, logística, almacén, planta, producción, geología, laboratorio, transporte, asistencia y facturación, con PDF/Excel, Azure Blob y JWT por roles; optimización de consultas N+1 en procesos críticos.
+- **Facturación electrónica y GRE SUNAT**: comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows en .NET 9 para los buzones SUNAT SOL y SUNAFIL con reintentos, alertas y jobs de Hangfire.
 - **Colaboración en automatización de laboratorio (Python)**: participé en el vigilante que procesa informes de laboratorios externos (SGS, AHK, Bureau Veritas) y deriva los casos dudosos a revisión humana.
-- **Frontend Angular 21 + PrimeNG**: adopción de signals/OnPush y control flow moderno, módulos lazy de comercial, logística, almacén, producción, planta, geología, laboratorio, transporte, RRHH, facturación y tareas; app móvil complementaria en .NET MAUI 10.
-- **Calidad**: **1,300+ pruebas automatizadas** (143 archivos), examen de regresión del asistente por perfil y workflow de **GitHub Actions** en cada push.
+- **Frontend Angular 21 + PrimeNG**: desarrollo y evolución del asistente en la web (chat, dictado/voz, tablas, propuestas y panel de administración), integración en tiempo real con SignalR y mejoras en módulos de comercial, asistencia y facturación; el ERP incluye app móvil complementaria en .NET MAUI 10.
+- **Calidad**: pruebas automatizadas en backend (xUnit) y frontend (Karma/Jasmine), más un arnés de evaluación del asistente con preguntas de regresión por rol y pruebas de inyección de prompts.
 
 ---
 
