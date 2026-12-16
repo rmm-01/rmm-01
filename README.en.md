@@ -175,6 +175,7 @@ Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
 [![Download demo](https://img.shields.io/badge/Download%20demo-Windows-2ea44f?style=flat-square&logo=windows&logoColor=white)](https://github.com/rmm-01/vulpex-asistente/releases/latest)
+[![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-2F80ED?style=flat-square&logo=githubpages&logoColor=white)](https://rmm-01.github.io/vulpex-asistente/)
 
 </td>
 <td width="50%" valign="top">
@@ -192,6 +193,7 @@ Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+[![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-2F80ED?style=flat-square&logo=githubpages&logoColor=white)](https://rmm-01.github.io/vulpex-asistente-erp/)
 
 </td>
 </tr>

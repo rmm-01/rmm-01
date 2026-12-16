@@ -175,6 +175,7 @@ Asistente de escritorio **Windows + Electron**: chat con streaming SSE, tablas d
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
 [![Descargar demo](https://img.shields.io/badge/Descargar%20demo-Windows-2ea44f?style=flat-square&logo=windows&logoColor=white)](https://github.com/rmm-01/vulpex-asistente/releases/latest)
+[![Demo web](https://img.shields.io/badge/Demo%20web-GitHub%20Pages-2F80ED?style=flat-square&logo=githubpages&logoColor=white)](https://rmm-01.github.io/vulpex-asistente/)
 
 </td>
 <td width="50%" valign="top">
@@ -192,6 +193,7 @@ Asistente **ERP** con backend **.NET 10** y frontend **Angular 22**: tool-callin
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+[![Demo web](https://img.shields.io/badge/Demo%20web-GitHub%20Pages-2F80ED?style=flat-square&logo=githubpages&logoColor=white)](https://rmm-01.github.io/vulpex-asistente-erp/)
 
 </td>
 </tr>
