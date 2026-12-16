@@ -107,7 +107,7 @@ Trabajo como Junior Full Stack Developer en un **ERP peruano para operaciones mi
 - **App de escritorio del asistente (Electron)**: construí la app con chat compacto/expandible, orbe flotante con globo y sonido, bandeja de Windows, notificaciones nativas, atajos globales, adjuntos por arrastre, voz y actualización automática; integrada con el mismo backend y frontend del ERP.
 - **Backend .NET 9 (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: trabajo en módulos de comercial, logística, almacén, planta, producción, geología, laboratorio, transporte, asistencia y facturación, con PDF/Excel, Azure Blob y JWT por roles; optimización de consultas N+1 en procesos críticos.
 - **Facturación electrónica y GRE SUNAT**: trabajo con comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows independientes en .NET 9 para los buzones SUNAT SOL y SUNAFIL (reintentos y vigilancia de salud), con jobs de Hangfire en la API para notificaciones y sincronizaciones programadas.
-- **Colaboración puntual en automatización de laboratorio (Python)**: ayudé con el vigilante que lee correos con informes de laboratorios externos (SGS, AHK, Bureau Veritas), los registra en el sistema y deja aparte los casos dudosos para que una persona los revise.
+- **Colaboración puntual en automatización de laboratorio (Python)**: ayudé con el vigilante que lee correos con informes de laboratorios externos (SGS, AHK, Bureau Veritas), los registra en el sistema y deja aparte los casos dudosos para que una persona los revise. Versión pública sanitizada: [Vulpex LabMail](https://github.com/rmm-01/vulpex-labmail).
 - **Frontend Angular 21 + PrimeNG**: desarrollo y hago evolucionar el asistente en la web (chat, dictado/voz, tablas, propuestas y panel de administración), integración en tiempo real con SignalR (chat y streaming del asistente) y mejoras en módulos de comercial, asistencia y facturación.
 - **Calidad**: pruebas automatizadas en backend (xUnit) y frontend (Karma/Jasmine), batería de regresión del asistente con preguntas reales y el perfil/rol de cada usuario, y pruebas de inyección de instrucciones ocultas en datos.
 
@@ -213,6 +213,19 @@ Puente de agentes **SSE + MCP** en Node.js: valida JWT, encola ejecuciones con l
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![LLM API](https://img.shields.io/badge/LLM%20API-D97757?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### [Vulpex LabMail](https://github.com/rmm-01/vulpex-labmail)
+Automatización en **Python** de informes de laboratorio por correo: lee `.eml`, extrae adjuntos **PDF/XLSX/CSV**, valida reglas y límites internos, registra los informes correctos y deja los dudosos en una **cola de revisión humana** con corrección, auditoría, idempotencia y consola web.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PDF](https://img.shields.io/badge/PDF-pypdf-DC2626?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-openpyxl-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
 
 </td>
 </tr>

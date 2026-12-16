@@ -107,7 +107,7 @@ I work as a Junior Full Stack Developer on a **Peruvian mining ERP** with **100+
 - **Desktop assistant app (Electron)**: I built the app with compact/expandable chat, floating orb with speech bubble and sound, Windows tray, native notifications, global shortcuts, drag-and-drop attachments, voice and automatic updates; integrated with the same ERP backend and frontend.
 - **.NET 9 backend (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: I work on commercial, logistics, warehouse, plant, production, geology, laboratory, transport, attendance and invoicing modules, with PDF/Excel, Azure Blob and role-based JWT; N+1 query optimization in critical processes.
 - **Electronic invoicing and GRE for SUNAT**: I work with invoices, credit/debit notes, dispatch guides, withholdings/certificates, payment declarations and reports; independent .NET 9 Windows services for SUNAT SOL and SUNAFIL inboxes (retries and health monitoring), with Hangfire jobs in the API for notifications and scheduled syncs.
-- **Occasional collaboration on Python laboratory automation**: helped with the watcher that reads emails containing external lab reports (SGS, AHK, Bureau Veritas), records them in the system and sets aside uncertain cases for a person to review.
+- **Occasional collaboration on Python laboratory automation**: helped with the watcher that reads emails containing external lab reports (SGS, AHK, Bureau Veritas), records them in the system and sets aside uncertain cases for a person to review. Sanitized public version: [Vulpex LabMail](https://github.com/rmm-01/vulpex-labmail).
 - **Angular 21 + PrimeNG frontend**: I develop and evolve the web assistant (chat, voice/dictation, tables, proposals and admin panel), real-time integration with SignalR (chat and assistant streaming) and improvements in commercial, attendance and invoicing modules.
 - **Quality**: automated backend (xUnit) and frontend (Karma/Jasmine) tests, an assistant regression suite with real questions and each user's profile/role, and tests for hidden instruction injection in data.
 
@@ -213,6 +213,19 @@ Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, 
 ![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![LLM API](https://img.shields.io/badge/LLM%20API-D97757?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### [Vulpex LabMail](https://github.com/rmm-01/vulpex-labmail)
+**Python** automation for emailed laboratory reports: reads `.eml` files, extracts **PDF/XLSX/CSV** attachments, validates rules and internal limits, auto-registers clean reports and routes doubtful ones to a **human review queue** with correction, audit, idempotency and a web console.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PDF](https://img.shields.io/badge/PDF-pypdf-DC2626?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-openpyxl-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
 
 </td>
 </tr>
