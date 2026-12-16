@@ -29,7 +29,7 @@ languages: ["Spanish (Native)", "English (B2)"]
 focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
 ```
 
-I mainly use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots, and occasionally experiment with other models (GLM, Muse, Big Pickle, etc.). I choose the model for the task and validate every suggestion with code review, tests and security judgment before integrating it.
+I mainly use **Claude (Claude Code)** and **DeepSeek via OpenCode** as my main coding assistants, and occasionally try other models (GLM, Muse, Big Pickle, etc.). I choose the model for each task and review every proposed change with diff review, tests and security judgment before integrating it.
 
 <table align="center">
   <thead>
@@ -58,7 +58,7 @@ I mainly use **Claude (Claude Code)** and **DeepSeek via OpenCode** as copilots,
 
 ### Private contributions
 
-I work on private company repositories; these are the real numbers of my contribution on `main`, accumulated across my experience. They do not show in the contribution graph.
+I work in private company repositories; these are the real numbers of my contributions on `main`, accumulated across my experience. These commits do not show up in the contributions graph.
 
 <table align="center">
   <thead>
@@ -71,8 +71,8 @@ I work on private company repositories; these are the real numbers of my contrib
   <tbody>
     <tr>
       <td align="center"><strong>private commits</strong> on <code>main</code><br/><sub>accumulated across private repos</sub></td>
-      <td align="center"><strong>companies / projects</strong><br/><sub>tracked</sub></td>
-      <td align="center"><strong>private repositories</strong><br/><sub>tracked</sub></td>
+      <td align="center"><strong>companies / projects</strong><br/><sub>included</sub></td>
+      <td align="center"><strong>private repositories</strong><br/><sub>included</sub></td>
     </tr>
   </tbody>
 </table>
@@ -81,7 +81,7 @@ I work on private company repositories; these are the real numbers of my contrib
 
 ### Current experience · Mining ERP
 
-Junior full stack developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers. The code is private; this is a summary of my experience and the stack I work with:
+I work as a Junior Full Stack Developer on a **Peruvian mining ERP** with **100+ active users**, in a team of 5 developers. The code is private; this is a summary of my experience and the stack I use:
 
 <table align="center">
   <thead>
@@ -102,24 +102,24 @@ Junior full stack developer on a **Peruvian mining ERP** with **100+ active user
 
 **Ecosystem:** Angular 21 + PrimeNG frontend, Electron desktop app, .NET 9 + EF Core/SQL Server API, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
 
-- **AI assistant for the ERP**, from prototype to production: **190 business tools** over read-only SQL, per-profile access (admin, commercial, accounting), PDF reading, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts. Includes an evaluation harness with real regression questions run under each user's profile.
-- **Agent bridge in Node.js (SSE + MCP)**: I maintain and extend the bridge that validates JWT against the API, runs Claude Code with MCP tools and 10-minute agent tokens, with a concurrency queue (5 simultaneous answers), memory across conversations and an admin/model console.
-- **Desktop assistant app (Electron)**: compact/expandable chat, floating orb with speech bubble and sound, Windows tray, native notifications, global shortcuts, drag-and-drop attachments, voice and automatic updates; integrated with the same ERP backend and frontend.
+- **AI assistant for the ERP**, from prototype to production: **190 business tools** over read-only SQL, per-profile access (admin, commercial, accounting), PDF reading, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts. Includes an evaluation suite with real regression questions run under each user's profile.
+- **Agent bridge in Node.js (SSE + MCP)**: I maintain and extend the bridge that validates the JWT against the API, runs Claude Code with MCP tools and 10-minute agent tokens; it includes a concurrency queue (5 simultaneous answers), memory across conversations and an admin/model console.
+- **Desktop assistant app (Electron)**: I built the app with compact/expandable chat, floating orb with speech bubble and sound, Windows tray, native notifications, global shortcuts, drag-and-drop attachments, voice and automatic updates; integrated with the same ERP backend and frontend.
 - **.NET 9 backend (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: I work on commercial, logistics, warehouse, plant, production, geology, laboratory, transport, attendance and invoicing modules, with PDF/Excel, Azure Blob and role-based JWT; N+1 query optimization in critical processes.
-- **Electronic invoicing and GRE for SUNAT**: invoices, credit/debit notes, dispatch guides, withholdings/certificates, payment declarations and reports; independent .NET 9 Windows services for SUNAT SOL and SUNAFIL inboxes (retries and health monitoring), with Hangfire jobs in the API for notifications and scheduled syncs.
+- **Electronic invoicing and GRE for SUNAT**: I work with invoices, credit/debit notes, dispatch guides, withholdings/certificates, payment declarations and reports; independent .NET 9 Windows services for SUNAT SOL and SUNAFIL inboxes (retries and health monitoring), with Hangfire jobs in the API for notifications and scheduled syncs.
 - **Occasional collaboration on Python laboratory automation**: helped with the watcher that reads emails containing external lab reports (SGS, AHK, Bureau Veritas), records them in the system and sets aside uncertain cases for a person to review.
-- **Angular 21 + PrimeNG frontend**: development and evolution of the web assistant (chat, voice/dictation, tables, proposals and admin panel), real-time integration with SignalR (chat and assistant streaming) and improvements in commercial, attendance and invoicing modules.
-- **Quality**: automated backend (xUnit) and frontend (Karma/Jasmine) tests, an AI assistant regression exam with real questions and each user's profile/role, and tests for hidden instruction injection in data.
+- **Angular 21 + PrimeNG frontend**: I develop and evolve the web assistant (chat, voice/dictation, tables, proposals and admin panel), real-time integration with SignalR (chat and assistant streaming) and improvements in commercial, attendance and invoicing modules.
+- **Quality**: automated backend (xUnit) and frontend (Karma/Jasmine) tests, an assistant regression suite with real questions and each user's profile/role, and tests for hidden instruction injection in data.
 
 ### Private project · Educational Android app
 
-- **Kotlin Multiplatform + Compose Multiplatform**: multi-role Android client with attendance, schedules, grades, messaging/forum, offline content (Room), Ktor, Koin and SignalR; private base of the public [AulaFelis](https://github.com/rmm-01/aulafelis) version.
+- **Kotlin Multiplatform + Compose Multiplatform**: multi-role Android client with attendance, schedules, grades, messaging/forum, offline content (Room), Ktor, Koin and SignalR; this private version was the base for the public [AulaFelis](https://github.com/rmm-01/aulafelis) release.
 
 ---
 
 ### Portfolio
 
-Public, working projects with fictional data. **AulaFelis, Vulpex ERP, Vulpex Asistente and Vulpex Asistente ERP are public versions of private projects.** Each card links to its repository with a demo and documentation.
+Public, working projects with fictional data. The cards for **AulaFelis, Vulpex ERP, Vulpex Asistente and Vulpex Asistente ERP** are public versions of private projects; each card links to its repository with a demo and documentation.
 
 <table>
 <tr>

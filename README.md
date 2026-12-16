@@ -29,7 +29,7 @@ languages: ["Spanish (Native)", "English (B2)"]
 focus: ["ERP systems", "Applied AI / LLM agents", "Electronic invoicing (SUNAT)", "Automated testing & CI"]
 ```
 
-Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos principales; de vez en cuando experimento con otros modelos (GLM, Muse, Big Pickle, etc.). Elijo el modelo según la tarea y valido cada propuesta con revisión de código, pruebas y criterio de seguridad antes de integrarla.
+Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como mis asistentes principales de programación; a veces pruebo otros modelos (GLM, Muse, Big Pickle, etc.). Elijo el modelo según la tarea y reviso cada cambio propuesto con lectura del diff, pruebas y criterio de seguridad antes de integrarlo.
 
 <table align="center">
   <thead>
@@ -58,7 +58,7 @@ Uso **Claude (Claude Code)** y **DeepSeek vía OpenCode** como copilotos princip
 
 ### Contribución privada
 
-Trabajo sobre repositorios privados de empresas; estos son los números reales de mi contribución en `main`, sumados a lo largo de mi experiencia. No aparecen en el gráfico de contribuciones.
+Trabajo en repositorios privados de empresas; estos son los números reales de mi contribución en `main`, acumulados a lo largo de mi experiencia. Estos commits no se reflejan en el gráfico de contribuciones.
 
 <table align="center">
   <thead>
@@ -71,8 +71,8 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
   <tbody>
     <tr>
       <td align="center"><strong>commits privados</strong> en <code>main</code><br/><sub>acumulados en repos privados</sub></td>
-      <td align="center"><strong>empresas / proyectos</strong><br/><sub>contabilizados</sub></td>
-      <td align="center"><strong>repositorios privados</strong><br/><sub>trackeados</sub></td>
+      <td align="center"><strong>empresas / proyectos</strong><br/><sub>incluidos</sub></td>
+      <td align="center"><strong>repositorios privados</strong><br/><sub>incluidos</sub></td>
     </tr>
   </tbody>
 </table>
@@ -81,7 +81,7 @@ Trabajo sobre repositorios privados de empresas; estos son los números reales d
 
 ### Experiencia actual · ERP minero
 
-Junior full stack developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, en un equipo de 5 desarrolladores. El código es privado; este es el resumen de mi experiencia y del stack en el que trabajo:
+Trabajo como Junior Full Stack Developer en un **ERP peruano para operaciones mineras** con **100+ usuarios activos**, dentro de un equipo de 5 desarrolladores. El código es privado; este es el resumen de mi experiencia y del stack que uso:
 
 <table align="center">
   <thead>
@@ -102,24 +102,24 @@ Junior full stack developer en un **ERP peruano para operaciones mineras** con *
 
 **Ecosistema:** frontend Angular 21 + PrimeNG, app de escritorio Electron, API .NET 9 + EF Core/SQL Server, workers Windows en .NET 9, automatizaciones Python y puente Node.js para agentes.
 
-- **Asistente de IA para el ERP**, de prototipo a producción: **190 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye un arnés de evaluación con preguntas reales de regresión ejecutadas con el perfil de cada usuario.
-- **Puente de agentes en Node.js (SSE + MCP)**: mantengo y extiendo el puente que valida JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de 10 minutos, con cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
-- **App de escritorio del asistente (Electron)**: chat compacto/expandible, orbe flotante con globo y sonido, bandeja de Windows, notificaciones nativas, atajos globales, adjuntos por arrastre, voz y actualización automática; integrada con el mismo backend y frontend del ERP.
+- **Asistente de IA para el ERP**, de prototipo a producción: **190 herramientas de negocio** sobre SQL de solo lectura, acceso por perfil (administración, comercial, contabilidad), lectura de PDFs, exportación a Excel/PDF, correos con aprobación humana, recordatorios y costo por respuesta con alertas de gasto. Incluye una batería de evaluación con preguntas reales de regresión ejecutadas con el perfil de cada usuario.
+- **Puente de agentes en Node.js (SSE + MCP)**: mantengo y amplío el puente que valida el JWT contra la API, ejecuta Claude Code con herramientas MCP y tokens de agente de 10 minutos; incluye cola de concurrencia (5 respuestas simultáneas), memoria entre conversaciones y consola de administración/modelos.
+- **App de escritorio del asistente (Electron)**: construí la app con chat compacto/expandible, orbe flotante con globo y sonido, bandeja de Windows, notificaciones nativas, atajos globales, adjuntos por arrastre, voz y actualización automática; integrada con el mismo backend y frontend del ERP.
 - **Backend .NET 9 (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: trabajo en módulos de comercial, logística, almacén, planta, producción, geología, laboratorio, transporte, asistencia y facturación, con PDF/Excel, Azure Blob y JWT por roles; optimización de consultas N+1 en procesos críticos.
-- **Facturación electrónica y GRE SUNAT**: comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows independientes en .NET 9 para los buzones SUNAT SOL y SUNAFIL (reintentos y vigilancia de salud), con jobs de Hangfire en la API para notificaciones y sincronizaciones programadas.
+- **Facturación electrónica y GRE SUNAT**: trabajo con comprobantes, notas, guías de remisión, detracciones/constancias, declaraciones de pagos y reportes; servicios Windows independientes en .NET 9 para los buzones SUNAT SOL y SUNAFIL (reintentos y vigilancia de salud), con jobs de Hangfire en la API para notificaciones y sincronizaciones programadas.
 - **Colaboración puntual en automatización de laboratorio (Python)**: ayudé con el vigilante que lee correos con informes de laboratorios externos (SGS, AHK, Bureau Veritas), los registra en el sistema y deja aparte los casos dudosos para que una persona los revise.
-- **Frontend Angular 21 + PrimeNG**: desarrollo y evolución del asistente en la web (chat, dictado/voz, tablas, propuestas y panel de administración), integración en tiempo real con SignalR (chat y streaming del asistente) y mejoras en módulos de comercial, asistencia y facturación.
-- **Calidad**: pruebas automatizadas en backend (xUnit) y frontend (Karma/Jasmine), examen de regresión del asistente con preguntas reales y el perfil/rol de cada usuario, y pruebas de inyección de instrucciones ocultas en datos.
+- **Frontend Angular 21 + PrimeNG**: desarrollo y hago evolucionar el asistente en la web (chat, dictado/voz, tablas, propuestas y panel de administración), integración en tiempo real con SignalR (chat y streaming del asistente) y mejoras en módulos de comercial, asistencia y facturación.
+- **Calidad**: pruebas automatizadas en backend (xUnit) y frontend (Karma/Jasmine), batería de regresión del asistente con preguntas reales y el perfil/rol de cada usuario, y pruebas de inyección de instrucciones ocultas en datos.
 
 ### Proyecto privado · App Android educativa
 
-- **Kotlin Multiplatform + Compose Multiplatform**: cliente Android multirol con asistencia, horarios, calificaciones, mensajería/foro, contenido offline (Room), Ktor, Koin y SignalR; base privada de la versión pública [AulaFelis](https://github.com/rmm-01/aulafelis).
+- **Kotlin Multiplatform + Compose Multiplatform**: cliente Android multirol con asistencia, horarios, calificaciones, mensajería/foro, contenido offline (Room), Ktor, Koin y SignalR; esta versión privada fue la base de la versión pública [AulaFelis](https://github.com/rmm-01/aulafelis).
 
 ---
 
 ### Portafolio
 
-Proyectos públicos, funcionales y con datos ficticios. **AulaFelis, Vulpex ERP, Vulpex Asistente y Vulpex Asistente ERP son versiones públicas de proyectos privados.** Cada tarjeta enlaza al repositorio con su demo y documentación.
+Proyectos públicos, funcionales y con datos ficticios. Las tarjetas de **AulaFelis, Vulpex ERP, Vulpex Asistente y Vulpex Asistente ERP** corresponden a versiones públicas de proyectos privados; cada tarjeta enlaza al repositorio con su demo y documentación.
 
 <table>
 <tr>
