@@ -103,7 +103,7 @@ I work as a Junior Full Stack Developer on a **Peruvian mining ERP** with **100+
 **Ecosystem:** Angular 21 + PrimeNG frontend, Electron desktop app, .NET 9 + EF Core/SQL Server API, .NET 9 Windows workers, Python automations and a Node.js agent bridge.
 
 - **AI assistant for the ERP**, from prototype to production: **190 business tools** over read-only SQL, per-profile access (admin, commercial, accounting), PDF reading, Excel/PDF export, emails with human approval, reminders, and cost per answer with spending alerts. Includes an evaluation suite with real regression questions run under each user's profile.
-- **Agent bridge in Node.js (SSE + MCP)**: I maintain and extend the bridge that validates the JWT against the API, runs Claude Code with MCP tools and 10-minute agent tokens; it includes a concurrency queue (5 simultaneous answers), memory across conversations and an admin/model console.
+- **Agent bridge in Node.js (SSE + MCP)**: I maintain and extend the bridge that validates JWT against the API, runs Claude Code with MCP tools and 10-minute agent tokens; it includes a concurrency queue (5 simultaneous answers), memory across conversations and an admin/model console. Sanitized public version: [Vulpex Agent Bridge](https://github.com/rmm-01/vulpex-agent-bridge).
 - **Desktop assistant app (Electron)**: I built the app with compact/expandable chat, floating orb with speech bubble and sound, Windows tray, native notifications, global shortcuts, drag-and-drop attachments, voice and automatic updates; integrated with the same ERP backend and frontend.
 - **.NET 9 backend (ASP.NET Core, EF Core + SQL Server, Hangfire, SignalR)**: I work on commercial, logistics, warehouse, plant, production, geology, laboratory, transport, attendance and invoicing modules, with PDF/Excel, Azure Blob and role-based JWT; N+1 query optimization in critical processes.
 - **Electronic invoicing and GRE for SUNAT**: I work with invoices, credit/debit notes, dispatch guides, withholdings/certificates, payment declarations and reports; independent .NET 9 Windows services for SUNAT SOL and SUNAFIL inboxes (retries and health monitoring), with Hangfire jobs in the API for notifications and scheduled syncs.
@@ -202,6 +202,20 @@ Full-stack ERP built with **Angular 22 + .NET 10 + SQLite**: sales, purchasing, 
 ### More projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+#### [Vulpex Agent Bridge](https://github.com/rmm-01/vulpex-agent-bridge)
+**SSE + MCP** agent bridge in Node.js: validates JWTs, queues runs with a concurrency limit, orchestrates LLM providers through APIs (**Anthropic, OpenRouter, OpenCode/OpenAI-compatible**) with a local demo mode, exposes MCP tools through 10-minute agent tokens, keeps memory and ships an admin console.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-38bdf8?style=flat-square)
+![SSE](https://img.shields.io/badge/Streaming%20SSE-374151?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![LLM API](https://img.shields.io/badge/LLM%20API-D97757?style=flat-square)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
