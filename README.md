@@ -63,7 +63,7 @@ Trabajo en repositorios privados de empresas; estos son los números reales de m
 <table align="center">
   <thead>
     <tr>
-      <th align="center"><!-- STATS_TOTAL -->1,808<!-- /STATS_TOTAL --></th>
+      <th align="center"><!-- STATS_TOTAL -->1,830<!-- /STATS_TOTAL --></th>
       <th align="center"><!-- STATS_COMPANIES -->2<!-- /STATS_COMPANIES --></th>
       <th align="center"><!-- STATS_REPOS -->6<!-- /STATS_REPOS --></th>
     </tr>
@@ -77,7 +77,7 @@ Trabajo en repositorios privados de empresas; estos son los números reales de m
   </tbody>
 </table>
 
-> Contabilizado al **<!-- STATS_DATE -->20 de diciembre de 2026<!-- /STATS_DATE -->**.
+> Contabilizado al **<!-- STATS_DATE -->21 de diciembre de 2026<!-- /STATS_DATE -->**.
 
 ### Experiencia actual · ERP minero
 
