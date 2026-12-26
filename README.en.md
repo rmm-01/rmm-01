@@ -63,7 +63,7 @@ I work in private company repositories; these are the real numbers of my contrib
 <table align="center">
   <thead>
     <tr>
-      <th align="center"><!-- STATS_TOTAL -->1,890<!-- /STATS_TOTAL --></th>
+      <th align="center"><!-- STATS_TOTAL -->1,895<!-- /STATS_TOTAL --></th>
       <th align="center"><!-- STATS_COMPANIES -->2<!-- /STATS_COMPANIES --></th>
       <th align="center"><!-- STATS_REPOS -->6<!-- /STATS_REPOS --></th>
     </tr>
@@ -77,7 +77,7 @@ I work in private company repositories; these are the real numbers of my contrib
   </tbody>
 </table>
 
-> Counted as of **<!-- STATS_DATE -->December 25, 2026<!-- /STATS_DATE -->**.
+> Counted as of **<!-- STATS_DATE -->December 26, 2026<!-- /STATS_DATE -->**.
 
 ### Current experience · Mining ERP
 
