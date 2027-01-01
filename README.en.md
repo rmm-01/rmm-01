@@ -77,7 +77,7 @@ I work in private company repositories; these are the real numbers of my contrib
   </tbody>
 </table>
 
-> Counted as of **<!-- STATS_DATE -->December 31, 2026<!-- /STATS_DATE -->**.
+> Counted as of **<!-- STATS_DATE -->January 1, 2027<!-- /STATS_DATE -->**.
 
 ### Current experience · Mining ERP
 

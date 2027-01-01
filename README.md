@@ -77,7 +77,7 @@ Trabajo en repositorios privados de empresas; estos son los números reales de m
   </tbody>
 </table>
 
-> Contabilizado al **<!-- STATS_DATE -->31 de diciembre de 2026<!-- /STATS_DATE -->**.
+> Contabilizado al **<!-- STATS_DATE -->1 de enero de 2027<!-- /STATS_DATE -->**.
 
 ### Experiencia actual · ERP minero
 
